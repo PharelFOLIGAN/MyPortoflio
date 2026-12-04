@@ -1,26 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="light">
+<html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Folly Pharel FOLIGAN — Développeur Web, Python &amp; IA | ESGIS Lomé</title>
-  <meta name="description" content="Portfolio de Folly Pharel FOLIGAN AZEDOHO, étudiant en L2 IA & Big Data à l'ESGIS Lomé (Bac F2 électronique), développeur Python, web et IA. Disponible pour un stage.">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f2f5f9" id="themeColor">
-
-  <!-- Thème appliqué avant le premier rendu (choix mémorisé, sinon préférence système) -->
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (t !== 'light' && t !== 'dark') {
-        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      }
-      document.documentElement.setAttribute('data-theme', t);
-      var m = document.getElementById('themeColor');
-      if (m) m.setAttribute('content', t === 'dark' ? '#04080d' : '#f2f5f9');
-    })();
-  </script>
+  <meta name="description" content="Portfolio de Folly Pharel FOLIGAN AZEDOHO, étudiant en L2 IA & Big Data à l'ESGIS Lomé (Bac F2 électronique), développeur web, Python et IA. Disponible pour stage et freelance.">
+  <meta name="theme-color" content="#ffffff">
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
@@ -33,15 +18,11 @@
   <meta name="twitter:title" content="Folly Pharel FOLIGAN — Portfolio Développeur & IA">
   <meta name="twitter:description" content="Découvrez mes réalisations en IA, développement web, Python et électronique embarquée.">
 
-  <!-- Typographies auto-hébergées : Manrope (interface) + Playfair Display (accents) -->
+  <!-- Typographies auto-hébergées : Manrope (sans) + Playfair Display (serif) -->
   <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 
   <style>
-    /* ==========================================================================
-       DESIGN SYSTEM — LIQUID GLASS (ONE UI) · ACCENT BLUEBLOOD #015086
-       Thèmes clair / sombre pilotés par [data-theme] sur <html>
-       ========================================================================== */
     @font-face {
       font-family: "Manrope";
       src: url("assets/fonts/manrope-latin-wght-normal.woff2") format("woff2");
@@ -59,94 +40,31 @@
     }
 
     :root {
-      /* Accent unique : Blueblood */
-      --accent: #015086;
-      --accent-rgb: 1, 80, 134;
-      --accent-hi: #0a69aa;
-      --accent-lo: #01365b;
-      --on-accent: #ffffff;
-      --wallpaper:
-        radial-gradient(120% 90% at 0% 0%, #2a93da 0%, transparent 55%),
-        radial-gradient(90% 80% at 100% 100%, #01233c 0%, transparent 60%),
-        linear-gradient(160deg, #0a69aa, #015086 50%, #01365b);
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-soft: #f5f5f5;
+      --pill-bg: #efefef;
+      --ink: #000000;
+      --ink-2: #18181b;
+      --muted: #4b5563;
+      --dim: #6b7280;
+      --line: #e5e7eb;
+      --line-strong: #9ca3af;
+      --nav-shadow: 0 4px 24px rgba(0, 0, 0, 0.065), 0 1px 3px rgba(0, 0, 0, 0.04);
 
-      --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
       --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-      /* Rayons One UI : grandes courbes continues */
-      --r-xl: 32px;
-      --r-lg: 24px;
-      --r-md: 18px;
+      --r-btn: 9px;
+      --r-card: 14px;
+      --r-lg: 18px;
       --r-pill: 999px;
 
-      --max-w: 1160px;
-      --gutter: clamp(18px, 4vw, 36px);
-      --ease: cubic-bezier(.4, 0, .2, 1);
-      --spring: cubic-bezier(.3, 1.45, .5, 1);
-    }
-
-    /* ---------- Thème clair ---------- */
-    :root,
-    [data-theme="light"] {
-      color-scheme: light;
-
-      --bg: #f2f5f9;
-      --surface-solid: #ffffff;
-      --text: #0a1520;
-      --muted: #3c4b5d;
-      --dim: #485669;
-
-      --accent-text: #015086;
-      --accent-soft: rgba(1, 80, 134, .09);
-      --accent-line: rgba(1, 80, 134, .28);
-      --hairline: rgba(10, 35, 60, .10);
-
-      --glass-bg: rgba(255, 255, 255, .56);
-      --glass-bg-nav: rgba(255, 255, 255, .64);
-      --glass-bg-strong: rgba(255, 255, 255, .80);
-      --glass-inset: rgba(255, 255, 255, .62);
-      --glass-rim: linear-gradient(145deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, .45) 30%, rgba(255, 255, 255, .25) 62%, rgba(255, 255, 255, .9));
-      --glass-inner: inset 0 1px 0 rgba(255, 255, 255, .95), inset 0 -12px 20px -16px rgba(255, 255, 255, .95);
-      --glass-shadow: 0 1px 2px rgba(6, 40, 72, .05), 0 16px 40px -20px rgba(6, 48, 88, .30);
-      --sheen: rgba(255, 255, 255, .75);
-
-      --orb-a: rgba(1, 80, 134, .20);
-      --orb-b: rgba(64, 160, 228, .26);
-      --sphere-1: rgba(10, 105, 170, .24);
-      --sphere-2: rgba(42, 147, 218, .28);
-      --grain: .035;
-    }
-
-    /* ---------- Thème sombre ---------- */
-    [data-theme="dark"] {
-      color-scheme: dark;
-
-      --bg: #04080d;
-      --surface-solid: #101922;
-      --text: #eef3f8;
-      --muted: #c0cbd8;
-      --dim: #a5b3c4;
-
-      --accent-text: #7dc1f4;
-      --accent-soft: rgba(96, 178, 240, .13);
-      --accent-line: rgba(125, 193, 244, .36);
-      --hairline: rgba(255, 255, 255, .09);
-
-      --glass-bg: rgba(255, 255, 255, .055);
-      --glass-bg-nav: rgba(22, 31, 42, .58);
-      --glass-bg-strong: rgba(14, 21, 30, .80);
-      --glass-inset: rgba(255, 255, 255, .06);
-      --glass-rim: linear-gradient(145deg, rgba(255, 255, 255, .36), rgba(255, 255, 255, .07) 30%, rgba(255, 255, 255, .03) 62%, rgba(255, 255, 255, .22));
-      --glass-inner: inset 0 1px 0 rgba(255, 255, 255, .13), inset 0 -12px 20px -16px rgba(255, 255, 255, .08);
-      --glass-shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 20px 46px -20px rgba(0, 0, 0, .75);
-      --sheen: rgba(255, 255, 255, .10);
-
-      --orb-a: rgba(1, 80, 134, .42);
-      --orb-b: rgba(10, 105, 170, .24);
-      --sphere-1: rgba(1, 80, 134, .62);
-      --sphere-2: rgba(10, 105, 170, .40);
-      --grain: .06;
+      --max-w: 1020px;
+      --hero-w: 680px;
+      --gutter: clamp(20px, 5vw, 40px);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     *, *::before, *::after {
@@ -159,49 +77,22 @@
       scroll-behavior: smooth;
       font-size: 16px;
       background-color: var(--bg);
-      color: var(--text);
+      color: var(--ink);
       -webkit-text-size-adjust: 100%;
     }
 
     body {
       font-family: var(--font-sans);
-      font-size: 1rem;
+      background-color: var(--bg);
+      color: var(--ink);
       line-height: 1.65;
-      color: var(--text);
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
-      position: relative;
-      min-height: 100vh;
-    }
-
-    /* Fond : halos diffus + deux sphères accent que le verre vient flouter */
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: -2;
-      pointer-events: none;
-      background:
-        radial-gradient(circle at 94% 4%, var(--sphere-1) 0, var(--sphere-1) calc(19vmax - 30px), transparent calc(19vmax + 30px)),
-        radial-gradient(circle at 3% 82%, var(--sphere-2) 0, var(--sphere-2) calc(13vmax - 30px), transparent calc(13vmax + 30px)),
-        radial-gradient(62vmax 52vmax at 82% 0%, var(--orb-a), transparent 64%),
-        radial-gradient(50vmax 50vmax at 0% 62%, var(--orb-b), transparent 66%),
-        radial-gradient(44vmax 38vmax at 72% 112%, var(--orb-a), transparent 64%),
-        var(--bg);
-    }
-
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      opacity: var(--grain);
-      pointer-events: none;
-      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+      -moz-osx-font-smoothing: grayscale;
     }
 
     ::selection {
-      background: rgba(var(--accent-rgb), .85);
+      background: #000000;
       color: #ffffff;
     }
 
@@ -213,23 +104,31 @@
     button {
       font: inherit;
       color: inherit;
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    ul {
+      list-style: none;
     }
 
     :focus-visible {
-      outline: 3px solid var(--accent-text);
+      outline: 2px solid #000000;
       outline-offset: 3px;
-      border-radius: 10px;
+      border-radius: 6px;
     }
 
     .skip-link {
-      position: absolute;
+      position: fixed;
       left: -9999px;
       top: 12px;
-      z-index: 999;
-      background: var(--accent);
-      color: var(--on-accent);
-      padding: 12px 20px;
-      font-weight: 700;
+      z-index: 9999;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 18px;
+      font-size: 0.875rem;
+      font-weight: 600;
       border-radius: var(--r-pill);
     }
 
@@ -249,13 +148,6 @@
       border: 0;
     }
 
-    .container {
-      max-width: calc(var(--max-w) + var(--gutter) * 2);
-      margin: 0 auto;
-      padding: 0 var(--gutter);
-    }
-
-    /* Icônes (sprite SVG en ligne) */
     .sprite {
       position: absolute;
       width: 0;
@@ -264,14 +156,15 @@
     }
 
     .i {
-      width: 1.15em;
-      height: 1.15em;
+      width: 1em;
+      height: 1em;
       flex: none;
       fill: none;
       stroke: currentColor;
-      stroke-width: 2;
+      stroke-width: 1.9;
       stroke-linecap: round;
       stroke-linejoin: round;
+      display: inline-block;
     }
 
     .i-fill {
@@ -279,223 +172,73 @@
       stroke: none;
     }
 
-    /* ==========================================================================
-       LIQUID GLASS — surface translucide, liseré lumineux, reflet au pointeur
-       ========================================================================== */
-    .glass {
-      position: relative;
-      isolation: isolate;
-      background: var(--glass-bg);
-      -webkit-backdrop-filter: blur(22px) saturate(175%);
-      backdrop-filter: blur(22px) saturate(175%);
-      border-radius: var(--r-xl);
-      box-shadow: var(--glass-shadow), var(--glass-inner);
+    .container {
+      width: 100%;
+      max-width: calc(var(--max-w) + var(--gutter) * 2);
+      margin: 0 auto;
+      padding: 0 var(--gutter);
     }
 
-    /* Liseré : arête de verre qui accroche la lumière en haut à gauche */
-    .glass::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      padding: 1px;
-      border-radius: inherit;
-      background: var(--glass-rim);
-      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-      -webkit-mask-composite: xor;
-      mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-      pointer-events: none;
-    }
-
-    /* Reflet mobile : suit le pointeur sur les surfaces interactives */
-    .glass.is-live::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      border-radius: inherit;
-      background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 0%), var(--sheen), transparent 60%);
-      opacity: 0;
-      transition: opacity .35s var(--ease);
-      pointer-events: none;
-    }
-
-    @media (hover: hover) {
-      .glass.is-live:hover::after {
-        opacity: 1;
-      }
-    }
-
-    .card {
-      transition: transform .35s var(--spring), box-shadow .3s var(--ease);
-    }
-
-    @media (hover: hover) {
-      .card.is-live:hover {
-        transform: translateY(-4px);
-      }
-    }
-
-    /* Pastille d'icône façon Réglages One UI */
-    .sq {
-      width: 42px;
-      height: 42px;
-      flex: none;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      color: var(--on-accent);
-      background: linear-gradient(160deg, var(--accent-hi), var(--accent));
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), 0 8px 16px -8px rgba(var(--accent-rgb), .75);
-    }
-
-    .sq .i {
-      width: 20px;
-      height: 20px;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      list-style: none;
-    }
-
-    .chip {
-      padding: 6px 13px;
-      border-radius: var(--r-pill);
-      background: var(--glass-inset);
-      box-shadow: inset 0 0 0 1px var(--hairline);
-      font-size: .84rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    /* ==========================================================================
-       BOUTONS (cible >= 44px, pression élastique)
-       ========================================================================== */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 48px;
-      padding: 0 22px;
-      border: 0;
-      border-radius: var(--r-pill);
-      font-family: var(--font-sans);
-      font-size: .95rem;
-      font-weight: 700;
-      line-height: 1.2;
-      text-align: center;
-      cursor: pointer;
-      transition: transform .3s var(--spring), box-shadow .25s var(--ease), background-color .25s var(--ease), color .25s var(--ease);
-    }
-
-    .btn:active {
-      transform: scale(.96);
-    }
-
-    .btn-primary {
-      color: var(--on-accent);
-      background: linear-gradient(180deg, var(--accent-hi), var(--accent));
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, .38),
-        inset 0 0 0 1px rgba(255, 255, 255, .12),
-        0 12px 24px -12px rgba(var(--accent-rgb), .85);
-    }
-
-    .btn-glass {
-      color: var(--text);
-    }
-
-    @media (hover: hover) {
-      .btn:hover {
-        transform: translateY(-2px);
-      }
-
-      .btn:active {
-        transform: scale(.96);
-      }
-
-      .btn-primary:hover {
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, .45),
-          inset 0 0 0 1px rgba(255, 255, 255, .16),
-          0 16px 30px -12px rgba(var(--accent-rgb), .95);
-      }
-
-      .btn-glass:hover {
-        color: var(--accent-text);
-      }
-    }
-
-    /* ==========================================================================
-       DOCK DE NAVIGATION — pilule flottante + bouton de thème
-       ========================================================================== */
+    /* Progression de lecture très discrète */
     .scroll-bar {
       position: fixed;
-      left: 0;
       top: 0;
-      z-index: 120;
-      height: 3px;
-      width: 0%;
-      border-radius: 0 3px 3px 0;
-      background: linear-gradient(90deg, var(--accent), var(--accent-text));
+      left: 0;
+      height: 2px;
+      width: 0;
+      background: #000000;
+      z-index: 200;
       pointer-events: none;
+      transition: width 80ms linear;
     }
 
-    .dock {
+    /* ==========================================================================
+       BARRE DE NAVIGATION FLOTTANTE EN PILULE (identique à la maquette)
+       ========================================================================== */
+    .nav-wrap {
       position: fixed;
-      top: 16px;
+      top: 22px;
       left: 0;
       right: 0;
       z-index: 100;
       display: flex;
       justify-content: center;
-      align-items: center;
-      gap: 10px;
-      padding: 0 12px;
+      padding: 0 14px;
       pointer-events: none;
     }
 
-    .dock > * {
-      pointer-events: auto;
-    }
-
     .nav {
-      -webkit-backdrop-filter: blur(26px) saturate(180%);
-      backdrop-filter: blur(26px) saturate(180%);
-      padding: 6px;
+      pointer-events: auto;
+      background: rgba(255, 255, 255, 0.96);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(0, 0, 0, 0.055);
       border-radius: var(--r-pill);
-      background: var(--glass-bg-nav);
+      box-shadow: var(--nav-shadow);
+      padding: 8px 10px;
+      max-width: 100%;
     }
 
     .nav ul {
       position: relative;
       display: flex;
       align-items: center;
-      gap: 2px;
-      list-style: none;
+      gap: 4px;
     }
 
-    /* Indicateur actif : goutte accent qui glisse d'un onglet à l'autre */
     .nav ul::before {
       content: "";
       position: absolute;
-      left: 0;
       top: 0;
       bottom: 0;
+      left: 0;
       width: var(--ind-w, 0px);
       transform: translateX(var(--ind-x, 0px));
+      background: #000000;
       border-radius: var(--r-pill);
-      background: linear-gradient(180deg, var(--accent-hi), var(--accent));
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, .38),
-        inset 0 0 0 1px rgba(255, 255, 255, .12),
-        0 8px 18px -8px rgba(var(--accent-rgb), .85);
       opacity: 0;
       pointer-events: none;
+      z-index: 0;
     }
 
     .nav ul.has-ind::before {
@@ -503,562 +246,471 @@
     }
 
     .nav ul.ind-ready::before {
-      transition: transform .5s var(--spring), width .4s var(--ease);
+      transition: transform 0.34s var(--ease), width 0.34s var(--ease), opacity 0.18s ease;
+    }
+
+    .nav li {
+      position: relative;
+      z-index: 1;
+      flex: none;
     }
 
     .nav a {
-      position: relative;
-      display: inline-flex;
+      display: flex;
       align-items: center;
-      gap: 8px;
-      min-height: 44px;
-      padding: 0 17px;
+      gap: 7px;
+      padding: 9px 18px;
       border-radius: var(--r-pill);
-      font-size: .9rem;
-      font-weight: 600;
-      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1;
+      color: #111111;
       white-space: nowrap;
-      transition: color .25s var(--ease), background-color .25s var(--ease);
+      transition: color 0.2s ease, background-color 0.2s ease;
     }
 
     .nav a .i {
-      width: 17px;
-      height: 17px;
+      width: 15px;
+      height: 15px;
+      stroke-width: 1.85;
     }
 
-    @media (hover: hover) {
-      .nav a:hover {
-        color: var(--text);
-        background: var(--accent-soft);
-      }
+    .nav a:hover:not([aria-current="true"]) {
+      background: #f4f4f5;
+      color: #000000;
     }
 
     .nav a[aria-current="true"] {
-      color: var(--on-accent);
-      background: transparent;
+      color: #ffffff;
     }
 
-    /* Sans JavaScript : l'onglet actif garde son fond accent */
+    /* Fallback si JS désactivé */
     .nav ul:not(.has-ind) a[aria-current="true"] {
-      background: var(--accent);
-    }
-
-    .theme-toggle {
-      -webkit-backdrop-filter: blur(26px) saturate(180%);
-      backdrop-filter: blur(26px) saturate(180%);
-      width: 56px;
-      height: 56px;
-      flex: none;
-      display: grid;
-      place-items: center;
-      border: 0;
-      border-radius: 50%;
-      background: var(--glass-bg-nav);
-      color: var(--text);
-      cursor: pointer;
-      transition: transform .3s var(--spring), color .25s var(--ease);
-    }
-
-    .theme-toggle[hidden] {
-      display: none;
-    }
-
-    .theme-toggle:active {
-      transform: scale(.92);
-    }
-
-    .theme-toggle .i {
-      grid-area: 1 / 1;
-      width: 21px;
-      height: 21px;
-      transition: transform .5s var(--spring), opacity .3s var(--ease);
-    }
-
-    [data-theme="light"] .theme-toggle .i-sun,
-    [data-theme="dark"] .theme-toggle .i-moon {
-      opacity: 0;
-      transform: rotate(-90deg) scale(.4);
-    }
-
-    @media (hover: hover) {
-      .theme-toggle:hover {
-        color: var(--accent-text);
-      }
+      background: #000000;
     }
 
     /* ==========================================================================
-       HERO — identité à gauche, « écran » de widgets en verre à droite
+       BOUTONS (rectangles aux coins légèrement arrondis, noir / contour noir)
        ========================================================================== */
-    .hero {
-      padding: 132px 0 72px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.22fr) minmax(300px, .78fr);
-      gap: clamp(32px, 6vw, 88px);
+    .btn {
+      display: inline-flex;
       align-items: center;
-      min-height: calc(100vh - 204px);
-      min-height: calc(100svh - 204px);
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: var(--r-btn);
+      font-size: 0.86rem;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.005em;
+      white-space: nowrap;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease);
     }
 
+    .btn .i {
+      width: 15px;
+      height: 15px;
+      stroke-width: 2;
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-dark {
+      background: #000000;
+      color: #ffffff;
+      border: 1.5px solid #000000;
+    }
+
+    .btn-dark:hover {
+      background: #1f1f1f;
+      border-color: #1f1f1f;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: #000000;
+      border: 1.5px solid #000000;
+    }
+
+    .btn-outline:hover {
+      background: #f4f4f5;
+      transform: translateY(-1px);
+    }
+
+    .btn-soft {
+      background: #ffffff;
+      color: #111111;
+      border: 1px solid var(--line);
+    }
+
+    .btn-soft:hover {
+      border-color: #000000;
+      color: #000000;
+      transform: translateY(-1px);
+    }
+
+    /* Badge pilule gris doux */
     .badge {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 8px 16px 8px 13px;
+      gap: 7px;
+      background: var(--pill-bg);
+      color: #1f1f1f;
       border-radius: var(--r-pill);
-      font-size: .86rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 26px;
+      padding: 6px 14px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -0.005em;
     }
 
-    .status-dot {
-      position: relative;
-      width: 9px;
-      height: 9px;
+    .badge-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #111111;
       flex: none;
-      border-radius: 50%;
-      background: var(--accent-text);
     }
 
-    .status-dot::after {
-      content: "";
-      position: absolute;
-      inset: -5px;
-      border-radius: 50%;
-      border: 2px solid var(--accent-text);
-      opacity: 0;
-      animation: ping 2.4s var(--ease) infinite;
+    /* ==========================================================================
+       HERO — Fidèle à la maquette, sans personnage
+       ========================================================================== */
+    .hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px var(--gutter) 84px;
+      background: #ffffff;
     }
 
-    @keyframes ping {
-      0% { transform: scale(.5); opacity: .7; }
-      70%, 100% { transform: scale(1.25); opacity: 0; }
+    .hero-inner {
+      width: 100%;
+      max-width: var(--hero-w);
+      margin: 0 auto;
+      text-align: left;
     }
 
     .hero h1 {
-      font-size: clamp(2.5rem, 5.6vw, 4.4rem);
+      margin-top: 26px;
+      font-family: var(--font-sans);
       font-weight: 800;
-      line-height: 1.04;
-      letter-spacing: -.045em;
-      color: var(--text);
-      margin-bottom: 18px;
-    }
-
-    .hero h1 .name {
-      display: block;
-      color: var(--accent-text);
+      font-size: clamp(2.55rem, 6.2vw, 4.35rem);
+      line-height: 1.07;
+      letter-spacing: -0.038em;
+      color: #000000;
     }
 
     .hero-role {
+      margin-top: 18px;
       font-family: var(--font-serif);
-      font-size: clamp(1.5rem, 3.1vw, 2.35rem);
       font-weight: 700;
-      line-height: 1.25;
-      min-height: 1.25em;
-      letter-spacing: -.01em;
-      color: var(--text);
-      white-space: nowrap;
-      margin-bottom: 18px;
+      font-size: clamp(1.55rem, 3.1vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: #000000;
+      min-height: 1.3em;
+    }
+
+    .hero-role .typed-wrap {
+      display: inline-flex;
+      align-items: center;
     }
 
     .caret {
       display: inline-block;
-      width: 2px;
-      height: 1em;
+      width: 2.5px;
+      height: 1.02em;
       margin-left: 3px;
-      vertical-align: -.14em;
-      background: currentColor;
-      animation: blink 1.05s steps(1) infinite;
+      transform: translateY(0.03em);
+      background: #000000;
+      animation: blink 1s steps(1, end) infinite;
     }
 
     @keyframes blink {
-      50% { opacity: 0; }
+      0%, 50% { opacity: 1; }
+      50.01%, 100% { opacity: 0; }
     }
 
     .hero-desc {
-      font-size: clamp(1rem, 1.3vw, 1.08rem);
-      color: var(--muted);
-      max-width: 54ch;
-      margin-bottom: 20px;
+      margin-top: 20px;
+      max-width: 560px;
+      font-size: 0.98rem;
+      line-height: 1.66;
+      color: #27272a;
+      font-weight: 400;
     }
 
     .hero-meta {
+      margin-top: 24px;
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 22px;
-      list-style: none;
-      font-size: .92rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 26px;
+      align-items: center;
+      gap: 14px 26px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #111111;
     }
 
     .hero-meta li {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
 
     .hero-meta .i {
-      color: var(--accent-text);
+      width: 15px;
+      height: 15px;
+      color: #000000;
     }
 
     .hero-btns {
+      margin-top: 26px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
     }
 
     .hero-rule {
-      height: 1px;
-      max-width: 520px;
       border: 0;
-      background: linear-gradient(90deg, var(--accent-line), var(--hairline) 60%, transparent);
-      margin: 32px 0 22px;
+      height: 1.5px;
+      background: #9ca3af;
+      opacity: 0.72;
+      margin: 34px 0 24px;
+      width: 100%;
     }
 
     .follow {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px 14px;
-      font-size: .92rem;
-      font-weight: 700;
-      color: var(--text);
+      gap: 18px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #111111;
     }
 
     .follow ul {
       display: flex;
-      gap: 8px;
-      list-style: none;
-    }
-
-    .icon-btn {
-      width: 46px;
-      height: 46px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      color: var(--text);
-      transition: transform .3s var(--spring), color .25s var(--ease);
-    }
-
-    .icon-btn .i {
-      width: 19px;
-      height: 19px;
-    }
-
-    .icon-btn:active {
-      transform: scale(.92);
-    }
-
-    @media (hover: hover) {
-      .icon-btn:hover {
-        color: var(--accent-text);
-        transform: translateY(-3px);
-      }
-    }
-
-    /* « Écran » One UI : fond accent + widgets en verre fumé */
-    .hero-visual {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      overflow: clip;
-      justify-self: end;
-      width: 100%;
-      max-width: 400px;
-      aspect-ratio: 4 / 5;
-      display: grid;
-      grid-template-rows: auto 1fr auto auto;
-      gap: 12px;
-      padding: 22px;
-      border-radius: 42px;
-      color: #ffffff;
-      background: var(--wallpaper);
-      box-shadow:
-        inset 0 0 0 1px rgba(255, 255, 255, .2),
-        inset 0 1px 0 rgba(255, 255, 255, .45),
-        0 34px 60px -30px rgba(var(--accent-rgb), .8);
-      transform: perspective(1000px) rotateX(calc(var(--py, 0) * -5deg)) rotateY(calc(var(--px, 0) * 5deg));
-      transition: transform .5s var(--ease);
-    }
-
-    .hv-orb {
-      position: absolute;
-      z-index: -1;
-      border-radius: 50%;
-      aspect-ratio: 1;
-      transform: translate(calc(var(--px, 0) * -18px), calc(var(--py, 0) * -18px));
-      transition: transform .5s var(--ease);
-    }
-
-    .hv-orb.a {
-      width: 58%;
-      right: -14%;
-      top: 9%;
-      background: radial-gradient(circle at 32% 28%, #7cc8f8, #2a93da 48%, #0a69aa);
-    }
-
-    .hv-orb.b {
-      width: 46%;
-      left: -13%;
-      bottom: 13%;
-      background: radial-gradient(circle at 35% 30%, #58b4ee, #0f7cc4 55%, #015086);
-    }
-
-
-    .w {
-      position: relative;
-      min-width: 0;
-      padding: 16px;
-      border-radius: 26px;
-      background: rgba(2, 34, 60, .30);
-      -webkit-backdrop-filter: blur(18px) saturate(170%);
-      backdrop-filter: blur(18px) saturate(170%);
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, .5),
-        inset 0 0 0 1px rgba(255, 255, 255, .16),
-        inset 0 -12px 20px -16px rgba(255, 255, 255, .35),
-        0 14px 30px -16px rgba(0, 18, 36, .7);
-    }
-
-    .w-label {
-      display: block;
-      font-size: .7rem;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, .78);
-    }
-
-    .w-profile {
-      display: flex;
       align-items: center;
-      gap: 12px;
-      padding: 12px 14px 12px 12px;
+      gap: 20px;
     }
 
-    .w-avatar {
-      width: 46px;
-      height: 46px;
-      flex: none;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: #ffffff;
-      color: var(--accent);
-      font-size: .95rem;
-      font-weight: 800;
-      letter-spacing: -.03em;
-    }
-
-    .w-id {
-      min-width: 0;
-      flex: 1;
-      line-height: 1.25;
-    }
-
-    .w-id b {
-      display: block;
-      font-size: .98rem;
-      font-weight: 800;
-    }
-
-    .w-id span {
-      font-size: .78rem;
-      font-weight: 600;
-      color: rgba(255, 255, 255, .82);
-    }
-
-    .w-state {
+    .follow a {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 5px 10px;
-      border-radius: var(--r-pill);
-      background: rgba(255, 255, 255, .18);
-      font-size: .7rem;
-      font-weight: 700;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      color: #000000;
+      border-radius: 6px;
+      transition: transform 0.18s var(--ease), opacity 0.18s ease;
     }
 
-    .w-state::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #ffffff;
+    .follow a .i {
+      width: 20px;
+      height: 20px;
     }
 
-    .w-row {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      min-height: 148px;
-    }
-
-    /* Point lumineux pris sous le widget « Formation » : le verre le diffuse */
-    .w-row::before {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      right: 21%;
-      bottom: 14%;
-      width: 17%;
-      aspect-ratio: 1;
-      border-radius: 50%;
-      background: radial-gradient(circle at 35% 30%, #ffffff, #bfe2fa);
-      transform: translate(calc(var(--px, 0) * -18px), calc(var(--py, 0) * -18px));
-      transition: transform .5s var(--ease);
-    }
-
-    .w-stat {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 6px;
-    }
-
-    .w-stat strong {
-      font-size: clamp(2.3rem, 4vw, 2.9rem);
-      font-weight: 800;
-      line-height: 1;
-      letter-spacing: -.05em;
-    }
-
-    .w-stat small {
-      font-size: .78rem;
-      font-weight: 600;
-      line-height: 1.3;
-      color: rgba(255, 255, 255, .86);
-    }
-
-    .w-prod {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .w-prod b {
-      display: block;
-      font-family: var(--font-serif);
-      font-size: 1.35rem;
-      font-weight: 700;
-      line-height: 1.25;
-    }
-
-    .w-prod small {
-      font-size: .78rem;
-      font-weight: 600;
-      color: rgba(255, 255, 255, .86);
-    }
-
-    .w-go {
-      width: 40px;
-      height: 40px;
-      flex: none;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: #ffffff;
-      color: var(--accent);
-    }
-
-    .w-dock {
-      display: flex;
-      justify-content: space-between;
-      gap: 6px;
-      padding: 7px;
-      border-radius: var(--r-pill);
-    }
-
-    .w-dock span {
-      flex: 1;
-      padding: 6px 4px;
-      border-radius: var(--r-pill);
-      background: rgba(255, 255, 255, .16);
-      font-size: .72rem;
-      font-weight: 700;
-      text-align: center;
-      white-space: nowrap;
+    .follow a:hover {
+      opacity: 0.6;
+      transform: translateY(-2px);
     }
 
     /* ==========================================================================
-       SECTIONS & EN-TÊTES
+       SECTIONS ÉDITORIALES MONOCHROMES
        ========================================================================== */
     .section {
-      padding: clamp(64px, 8vw, 104px) 0;
-      scroll-margin-top: 24px;
+      padding: clamp(72px, 9vw, 112px) 0;
+      border-top: 1px solid #eeeeee;
+      scroll-margin-top: 76px;
     }
 
     .section-head {
-      margin-bottom: clamp(28px, 4vw, 44px);
+      max-width: 640px;
+      margin-bottom: clamp(32px, 4.5vw, 48px);
     }
 
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 6px 15px 6px 7px;
-      border-radius: var(--r-pill);
-      font-size: .82rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 18px;
-    }
-
-    .tag b {
-      min-width: 26px;
-      height: 26px;
-      padding: 0 7px;
-      display: inline-grid;
-      place-items: center;
-      border-radius: var(--r-pill);
-      background: linear-gradient(180deg, var(--accent-hi), var(--accent));
-      color: var(--on-accent);
-      font-size: .72rem;
+    .section-head h2 {
+      margin-top: 14px;
+      font-family: var(--font-sans);
       font-weight: 800;
+      font-size: clamp(1.9rem, 3.8vw, 2.75rem);
+      line-height: 1.12;
+      letter-spacing: -0.032em;
+      color: #000000;
     }
 
-    .tag b .i {
-      width: 13px;
-      height: 13px;
-    }
-
-    .section-head h2,
-    .contact-box h2 {
-      font-size: clamp(1.95rem, 4.2vw, 3.15rem);
-      font-weight: 800;
-      line-height: 1.1;
-      letter-spacing: -.04em;
-      color: var(--text);
-      margin-bottom: 12px;
-      text-wrap: balance;
-    }
-
-    h2 em {
+    .section-head h2 em {
       font-family: var(--font-serif);
       font-style: normal;
       font-weight: 700;
-      letter-spacing: -.015em;
-      color: var(--accent-text);
+      letter-spacing: -0.01em;
     }
 
-    .sub {
+    .section-head .sub {
+      margin-top: 12px;
+      font-size: 0.96rem;
+      line-height: 1.65;
       color: var(--muted);
-      max-width: 62ch;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: var(--r-card);
+      transition: border-color 0.2s ease, transform 0.22s var(--ease), box-shadow 0.22s ease;
+    }
+
+    .card-hover:hover {
+      border-color: #000000;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px -22px rgba(0, 0, 0, 0.28);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: var(--r-pill);
+      background: #f4f4f5;
+      border: 1px solid #e4e4e7;
+      color: #18181b;
+      font-size: 0.78rem;
+      font-weight: 500;
+      line-height: 1.2;
     }
 
     /* ==========================================================================
-       01 — PROJETS PHARES + VITRINES NETLIFY
+       À PROPOS & PARCOURS
        ========================================================================== */
-    .featured-grid {
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .about-text {
+      padding: clamp(24px, 3.5vw, 34px);
+    }
+
+    .about-text p {
+      font-size: 0.96rem;
+      line-height: 1.74;
+      color: #27272a;
+    }
+
+    .about-text p + p {
+      margin-top: 16px;
+    }
+
+    .about-text strong {
+      color: #000000;
+      font-weight: 700;
+    }
+
+    .facts-col {
+      display: grid;
+      gap: 14px;
+    }
+
+    .fact {
+      padding: 20px 24px;
+    }
+
+    .fact strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1.18;
+      color: #000000;
+    }
+
+    .fact span {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .sub-block {
+      margin-top: clamp(44px, 6vw, 68px);
+      scroll-margin-top: 90px;
+    }
+
+    .sub-block-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 20px;
+      margin-bottom: 18px;
+    }
+
+    .sub-block-head h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #000000;
+    }
+
+    .sub-block-head p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .timeline {
+      border-top: 1px solid var(--line);
+    }
+
+    .tl-item {
+      display: grid;
+      grid-template-columns: 160px minmax(0, 1fr);
+      gap: 12px 28px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+
+    .tl-item .date {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--dim);
+      text-transform: uppercase;
+    }
+
+    .tl-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #000000;
+      letter-spacing: -0.015em;
+    }
+
+    .tl-item p {
+      margin-top: 5px;
+      font-size: 0.91rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* ==========================================================================
+       PROJETS PHARES + VITRINES NETLIFY
+       ========================================================================== */
+    .projects-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
@@ -1067,246 +719,213 @@
     .project-card {
       display: flex;
       flex-direction: column;
-      padding: 10px;
+      overflow: hidden;
     }
 
-    /* Le projet #1 (Liora SaaS IA) occupe toute la largeur en tête */
-    .project-card.is-hero-project {
+    .project-card.is-featured {
       grid-column: 1 / -1;
       display: grid;
-      grid-template-columns: minmax(240px, .8fr) minmax(0, 1.4fr);
-      align-items: stretch;
+      grid-template-columns: minmax(260px, 0.82fr) minmax(0, 1.38fr);
     }
 
-    .thumb {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      min-height: 172px;
+    .proj-banner {
+      background: #fafafa;
+      border-bottom: 1px solid var(--line);
+      padding: 22px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
-      padding: 16px;
-      border-radius: calc(var(--r-xl) - 10px);
+      min-height: 124px;
+    }
+
+    .project-card.is-featured .proj-banner {
+      background: #000000;
       color: #ffffff;
-      background: var(--wallpaper);
-      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16), inset 0 1px 0 rgba(255, 255, 255, .4);
+      border-bottom: 0;
+      border-right: 1px solid #000000;
+      min-height: 100%;
+      padding: 28px;
     }
 
-    .thumb::before,
-    .thumb::after {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      border-radius: 50%;
-      aspect-ratio: 1;
-    }
-
-    .thumb::before {
-      width: 46%;
-      right: -8%;
-      top: -22%;
-      background: radial-gradient(circle at 32% 30%, #7cc8f8, #2a93da 50%, #0a69aa);
-    }
-
-    .thumb::after {
-      width: 30%;
-      left: 10%;
-      bottom: -18%;
-      background: radial-gradient(circle at 35% 30%, #58b4ee, #0f7cc4 55%, #015086);
-    }
-
-    .project-card:nth-child(2) .thumb::before { right: auto; left: -10%; top: auto; bottom: -30%; }
-    .project-card:nth-child(2) .thumb::after { left: auto; right: 8%; bottom: auto; top: -20%; }
-    .project-card:nth-child(3) .thumb::before { right: 26%; top: -44%; }
-    .project-card:nth-child(3) .thumb::after { left: auto; right: -6%; bottom: -24%; }
-
-    .thumb-top {
+    .proj-banner-top {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
-      gap: 10px;
+      gap: 12px;
     }
 
-    .thumb-label,
-    .thumb-num {
-      display: inline-flex;
-      align-items: center;
-      min-height: 30px;
-      padding: 0 13px;
-      border-radius: var(--r-pill);
-      background: rgba(2, 34, 60, .28);
-      -webkit-backdrop-filter: blur(12px) saturate(170%);
-      backdrop-filter: blur(12px) saturate(170%);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 0 0 1px rgba(255, 255, 255, .16);
-      font-size: .78rem;
-      font-weight: 700;
-    }
-
-    .thumb-num {
-      padding: 0 11px;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .thumb-code {
-      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
-      font-weight: 800;
-      letter-spacing: -.02em;
-      line-height: 1.25;
-      text-shadow: 0 1px 12px rgba(0, 20, 40, .35);
-    }
-
-    .project-body {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      padding: 20px 14px 12px;
-    }
-
-    .is-hero-project .project-body {
-      padding: 16px 16px 14px 26px;
-    }
-
-    .project-card h3 {
-      font-size: 1.3rem;
-      font-weight: 800;
-      letter-spacing: -.025em;
-      line-height: 1.25;
-      color: var(--text);
-      margin-bottom: 10px;
-    }
-
-    .project-card p {
-      color: var(--muted);
-      margin-bottom: 16px;
-      flex: 1;
-    }
-
-    .tech {
-      margin-bottom: 18px;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px 18px;
-    }
-
-    .proj-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: .86rem;
+    .proj-cat {
+      font-size: 0.74rem;
       font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
       color: var(--dim);
     }
 
-    .proj-status::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent-text);
+    .project-card.is-featured .proj-cat {
+      color: rgba(255, 255, 255, 0.72);
     }
 
-    /* Index des 5 vitrines Netlify (divulgation progressive) */
-    .vitrines-wrap {
-      margin-top: 44px;
+    .proj-num {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #000000;
+      line-height: 1;
     }
 
+    .project-card.is-featured .proj-num {
+      color: #ffffff;
+      font-size: 1.75rem;
+    }
+
+    .proj-domain {
+      margin-top: 22px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: #3f3f46;
+      word-break: break-word;
+    }
+
+    .project-card.is-featured .proj-domain {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .proj-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .project-card.is-featured .proj-body {
+      padding: 28px;
+    }
+
+    .proj-body h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #000000;
+      line-height: 1.25;
+    }
+
+    .proj-body p {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      line-height: 1.64;
+      color: var(--muted);
+    }
+
+    .proj-body .chips {
+      margin-top: 16px;
+    }
+
+    .proj-links {
+      margin-top: auto;
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 16px;
+    }
+
+    .proj-status {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--dim);
+    }
+
+    /* Accordéon des vitrines 04–08 */
     .vitrines-head {
       display: flex;
       flex-wrap: wrap;
+      align-items: flex-end;
       justify-content: space-between;
-      align-items: center;
       gap: 14px;
       margin-bottom: 16px;
     }
 
     .vitrines-head h3 {
-      font-size: 1.25rem;
+      font-size: 1.18rem;
       font-weight: 800;
-      letter-spacing: -.02em;
-      color: var(--text);
+      letter-spacing: -0.02em;
+      color: #000000;
     }
 
     .vitrines-head p {
-      color: var(--dim);
-      font-size: .96rem;
+      margin-top: 4px;
+      font-size: 0.89rem;
+      color: var(--muted);
     }
 
     .vitrines-list {
+      border: 1px solid var(--line);
+      border-radius: var(--r-card);
       overflow: hidden;
+      background: #ffffff;
     }
 
     .vitrine-row + .vitrine-row {
-      border-top: 1px solid var(--hairline);
+      border-top: 1px solid var(--line);
     }
 
     .vitrine-row summary {
       list-style: none;
       display: grid;
-      grid-template-columns: 40px minmax(0, 1.3fr) auto auto;
+      grid-template-columns: 42px minmax(0, 1fr) auto auto;
       align-items: center;
       gap: 14px;
-      min-height: 64px;
-      padding: 12px 22px 12px 14px;
+      padding: 17px 22px;
       cursor: pointer;
-      transition: background-color .2s var(--ease);
+      transition: background-color 0.16s ease;
     }
 
     .vitrine-row summary::-webkit-details-marker {
       display: none;
     }
 
-    .vitrine-row summary:focus-visible {
-      outline-offset: -4px;
-      border-radius: 22px;
-    }
-
-    @media (hover: hover) {
-      .vitrine-row summary:hover {
-        background: var(--accent-soft);
-      }
+    .vitrine-row summary:hover {
+      background: #fafafa;
     }
 
     .v-num {
-      width: 40px;
-      height: 40px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: var(--accent-soft);
-      color: var(--accent-text);
-      font-size: .86rem;
-      font-weight: 800;
-      font-variant-numeric: tabular-nums;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--dim);
     }
 
     .v-title {
+      font-size: 0.95rem;
       font-weight: 700;
-      color: var(--text);
+      color: #000000;
+      letter-spacing: -0.01em;
     }
 
     .v-sector {
-      font-size: .84rem;
-      font-weight: 600;
-      color: var(--dim);
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: #f4f4f5;
+      padding: 4px 10px;
+      border-radius: var(--r-pill);
+      white-space: nowrap;
     }
 
     .v-toggle {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: .86rem;
-      font-weight: 700;
-      color: var(--accent-text);
+      gap: 5px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #111111;
     }
 
     .v-toggle .i {
-      transition: transform .35s var(--spring);
+      width: 15px;
+      height: 15px;
+      transition: transform 0.2s var(--ease);
     }
 
     .vitrine-row[open] .v-toggle .i {
@@ -1314,411 +933,338 @@
     }
 
     .v-body {
-      padding: 4px 22px 22px 68px;
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
-      align-items: flex-end;
-      gap: 16px 28px;
+      gap: 16px 24px;
+      padding: 16px 22px 20px 78px;
+      border-top: 1px dashed #efefef;
+      background: #fcfcfc;
+    }
+
+    .v-body > div {
+      max-width: 600px;
     }
 
     .v-body p {
+      font-size: 0.9rem;
+      line-height: 1.62;
       color: var(--muted);
-      max-width: 60ch;
     }
 
-    .v-body .v-stack {
+    .v-stack {
       margin-top: 8px;
       font-family: var(--font-mono);
-      font-size: .82rem;
-      color: var(--dim);
+      font-size: 0.76rem !important;
+      color: var(--dim) !important;
     }
 
     /* ==========================================================================
-       02 — COMPÉTENCES (CONTRÔLE SEGMENTÉ + 4 PILIERS)
+       SERVICES & COMPÉTENCES
        ========================================================================== */
-    .filter-bar {
-      display: inline-block;
-      max-width: 100%;
-      border-radius: 28px;
-      margin-bottom: 24px;
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
     }
 
-    .filter-scroll {
+    .service-card {
+      padding: 26px 24px;
       display: flex;
-      gap: 4px;
-      padding: 6px;
-      border-radius: inherit;
-      overflow-x: auto;
-      overscroll-behavior-x: contain;
-      scrollbar-width: none;
+      flex-direction: column;
     }
 
-    .filter-scroll::-webkit-scrollbar {
-      display: none;
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #000000;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .service-icon .i {
+      width: 19px;
+      height: 19px;
+    }
+
+    .service-card h3 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #000000;
+    }
+
+    .service-card p {
+      margin-top: 9px;
+      font-size: 0.9rem;
+      line-height: 1.62;
+      color: var(--muted);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
     }
 
     .filter-btn {
-      min-height: 44px;
-      padding: 0 18px;
-      border: 0;
-      flex: none;
+      padding: 8px 15px;
       border-radius: var(--r-pill);
-      background: transparent;
-      color: var(--muted);
-      font-family: var(--font-sans);
-      font-size: .9rem;
-      font-weight: 700;
-      white-space: nowrap;
-      cursor: pointer;
-      transition: background-color .25s var(--ease), color .25s var(--ease), transform .3s var(--spring), box-shadow .25s var(--ease);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #27272a;
+      background: #f4f4f5;
+      border: 1px solid #e4e4e7;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
     }
 
-    .filter-btn:active {
-      transform: scale(.95);
-    }
-
-    @media (hover: hover) {
-      .filter-btn:hover {
-        color: var(--text);
-        background: var(--accent-soft);
-      }
+    .filter-btn:hover {
+      border-color: #000000;
+      color: #000000;
     }
 
     .filter-btn[aria-pressed="true"] {
-      color: var(--on-accent);
-      background: linear-gradient(180deg, var(--accent-hi), var(--accent));
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .38), 0 8px 18px -8px rgba(var(--accent-rgb), .85);
+      background: #000000;
+      color: #ffffff;
+      border-color: #000000;
     }
 
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
     }
 
     .skill-card {
-      padding: 24px;
+      padding: 22px 24px;
     }
 
     .skill-card[hidden] {
       display: none;
     }
 
-    .skill-card h3 {
+    .skill-card h4 {
       display: flex;
       align-items: center;
-      gap: 13px;
-      font-size: 1.08rem;
-      font-weight: 800;
-      letter-spacing: -.02em;
-      line-height: 1.25;
-      color: var(--text);
-      margin-bottom: 18px;
-    }
-
-    /* ==========================================================================
-       03 — À PROPOS & PARCOURS
-       ========================================================================== */
-    .about-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.5fr) minmax(230px, .6fr);
-      gap: 20px;
-      align-items: stretch;
-    }
-
-    .about-text {
-      padding: clamp(24px, 3.2vw, 38px);
-    }
-
-    .about-text p {
-      color: var(--muted);
-      max-width: 70ch;
-    }
-
-    .about-text p + p {
-      margin-top: 16px;
-    }
-
-    .about-text strong {
-      color: var(--text);
+      gap: 10px;
+      font-size: 0.98rem;
       font-weight: 700;
+      color: #000000;
+      margin-bottom: 14px;
     }
 
-    .facts-row {
-      display: grid;
-      gap: 20px;
-    }
-
-    .fact {
-      display: flex;
-      flex-direction: column;
+    .skill-card .sq {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: #f4f4f5;
+      border: 1px solid #e4e4e7;
+      color: #000000;
+      display: inline-flex;
+      align-items: center;
       justify-content: center;
-      padding: 22px 24px;
+      flex: none;
     }
 
-    .fact strong {
-      display: block;
-      font-size: clamp(1.4rem, 2.2vw, 1.75rem);
-      font-weight: 800;
-      letter-spacing: -.035em;
-      line-height: 1.2;
-      color: var(--accent-text);
-      margin-bottom: 4px;
-    }
-
-    .fact span {
-      font-size: .9rem;
-      font-weight: 600;
-      color: var(--dim);
-    }
-
-    #parcours {
-      margin-top: clamp(64px, 8vw, 104px);
-      scroll-margin-top: 110px;
-    }
-
-    .timeline {
-      overflow: hidden;
-    }
-
-    .tl-item {
-      display: grid;
-      grid-template-columns: 150px minmax(0, 1fr);
-      gap: 8px 24px;
-      align-items: start;
-      padding: 24px 28px;
-    }
-
-    .tl-item + .tl-item {
-      border-top: 1px solid var(--hairline);
-    }
-
-    .tl-item .date {
-      justify-self: start;
-      padding: 5px 12px;
-      border-radius: var(--r-pill);
-      background: var(--accent-soft);
-      color: var(--accent-text);
-      font-size: .76rem;
-      font-weight: 800;
-      letter-spacing: .04em;
-      white-space: nowrap;
-    }
-
-    .tl-item h3 {
-      font-size: 1.1rem;
-      font-weight: 800;
-      letter-spacing: -.02em;
-      line-height: 1.3;
-      color: var(--text);
-      margin-bottom: 6px;
-    }
-
-    .tl-item p {
-      color: var(--muted);
+    .skill-card .sq .i {
+      width: 14px;
+      height: 14px;
     }
 
     /* ==========================================================================
-       04 — CONTACT DIRECT & CV
+       CONTACT
        ========================================================================== */
     .contact-box {
-      overflow: hidden;
-      padding: clamp(32px, 5vw, 60px);
+      padding: clamp(34px, 6vw, 56px) clamp(22px, 5vw, 48px);
       text-align: center;
+      background: #fafafa;
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+    }
+
+    .contact-box h2 {
+      margin-top: 14px;
+      font-size: clamp(1.95rem, 4vw, 2.85rem);
+      font-weight: 800;
+      letter-spacing: -0.032em;
+      line-height: 1.12;
+      color: #000000;
+    }
+
+    .contact-box h2 em {
+      font-family: var(--font-serif);
+      font-style: normal;
+      font-weight: 700;
     }
 
     .contact-box > p {
+      margin: 12px auto 0;
+      max-width: 540px;
+      font-size: 0.96rem;
+      line-height: 1.65;
       color: var(--muted);
-      max-width: 56ch;
-      margin: 0 auto 28px;
     }
 
     .contact-email-box {
+      margin: 28px auto 0;
       display: inline-flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 8px 14px;
+      gap: 12px;
+      padding: 8px 8px 8px 20px;
+      background: #ffffff;
+      border: 1px solid #d4d4d8;
+      border-radius: 12px;
       max-width: 100%;
-      padding: 7px 7px 7px 22px;
-      border-radius: 30px;
-      background: var(--glass-inset);
-      box-shadow: inset 0 0 0 1px var(--accent-line);
-      margin-bottom: 12px;
     }
 
     .contact-email-box a {
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-      font-size: 1.02rem;
+      font-size: clamp(0.92rem, 2.2vw, 1.05rem);
       font-weight: 700;
-      color: var(--text);
+      color: #000000;
       word-break: break-all;
     }
 
-    .copy-btn {
-      min-height: 44px;
-      padding: 0 18px;
-      font-size: .9rem;
+    .contact-email-box a:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
     }
 
     .copy-feedback {
-      min-height: 24px;
-      font-size: .9rem;
-      font-weight: 600;
-      color: var(--accent-text);
-      margin-bottom: 22px;
+      min-height: 1.3em;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: #18181b;
     }
 
-    .socials {
+    .contact-links {
+      margin-top: 22px;
       display: flex;
-      justify-content: center;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 10px;
     }
 
-    .social-link {
-      min-height: 46px;
-      padding: 0 18px;
+    .contact-pill {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
-      border-radius: var(--r-pill);
-      background: var(--glass-inset);
-      box-shadow: inset 0 0 0 1px var(--hairline);
-      color: var(--text);
-      font-size: .92rem;
-      font-weight: 700;
-      transition: transform .3s var(--spring), color .25s var(--ease), box-shadow .25s var(--ease), background-color .25s var(--ease);
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: var(--r-btn);
+      background: #ffffff;
+      border: 1px solid var(--line);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #111111;
+      transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s var(--ease);
     }
 
-    .social-link .i {
-      color: var(--accent-text);
+    .contact-pill .i {
+      width: 15px;
+      height: 15px;
     }
 
-    .social-link:active {
-      transform: scale(.96);
-    }
-
-    @media (hover: hover) {
-      .social-link:hover {
-        transform: translateY(-2px);
-        color: var(--accent-text);
-        background: var(--accent-soft);
-        box-shadow: inset 0 0 0 1px var(--accent-line);
-      }
+    .contact-pill:hover {
+      border-color: #000000;
+      transform: translateY(-1px);
     }
 
     /* ==========================================================================
        FOOTER
        ========================================================================== */
     footer {
-      padding: 8px 0 44px;
+      border-top: 1px solid #eeeeee;
+      padding: 28px 0 36px;
+      font-size: 0.83rem;
       color: var(--dim);
-      font-size: .92rem;
     }
 
     .footer-inner {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
-      gap: 12px 28px;
-      padding-top: 26px;
-      border-top: 1px solid var(--hairline);
+      justify-content: space-between;
+      gap: 12px 24px;
     }
 
     .footer-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 4px 20px;
+      align-items: center;
+      gap: 18px;
     }
 
     .footer-links a {
-      min-height: 44px;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      color: var(--muted);
-      font-weight: 600;
-      transition: color .2s var(--ease);
+      gap: 4px;
+      color: #27272a;
+      font-weight: 500;
+      transition: color 0.15s ease;
     }
 
-    .footer-links a .i {
-      width: 15px;
-      height: 15px;
+    .footer-links a:hover {
+      color: #000000;
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
-    @media (hover: hover) {
-      .footer-links a:hover {
-        color: var(--accent-text);
-      }
+    .footer-links .i {
+      width: 13px;
+      height: 13px;
     }
 
     /* ==========================================================================
-       ASSISTANT (BULLE + PANNEAU EN VERRE)
+       ASSISTANT DISCRET (monochrome noir & blanc)
        ========================================================================== */
     .chat-toggle {
       position: fixed;
-      bottom: 22px;
       right: 22px;
-      z-index: 200;
-      width: 58px;
-      height: 58px;
-      display: grid;
-      place-items: center;
-      border: 0;
+      bottom: 22px;
+      z-index: 90;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
-      cursor: pointer;
-      color: var(--on-accent);
-      background: linear-gradient(180deg, var(--accent-hi), var(--accent));
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, .42),
-        inset 0 0 0 1px rgba(255, 255, 255, .14),
-        0 16px 30px -12px rgba(var(--accent-rgb), .9);
-      transition: transform .3s var(--spring), box-shadow .25s var(--ease);
+      background: #000000;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      transition: transform 0.18s var(--ease), background-color 0.18s ease;
     }
 
-    .chat-toggle:active {
-      transform: scale(.92);
-    }
-
-    @media (hover: hover) {
-      .chat-toggle:hover {
-        transform: scale(1.07);
-      }
+    .chat-toggle:hover {
+      background: #1f1f1f;
+      transform: translateY(-2px);
     }
 
     .chat-toggle .i {
-      width: 24px;
-      height: 24px;
+      width: 20px;
+      height: 20px;
     }
 
     .chat-box {
-      -webkit-backdrop-filter: blur(30px) saturate(180%);
-      backdrop-filter: blur(30px) saturate(180%);
       position: fixed;
-      bottom: 94px;
       right: 22px;
-      z-index: 200;
-      width: 372px;
-      max-width: calc(100vw - 28px);
-      height: 510px;
-      max-height: calc(100vh - 120px);
-      max-height: calc(100dvh - 120px);
+      bottom: 82px;
+      z-index: 95;
+      width: min(360px, calc(100vw - 28px));
+      background: #ffffff;
+      border: 1px solid #d4d4d8;
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.14);
+      overflow: hidden;
       display: flex;
       flex-direction: column;
-      overflow: hidden;
-      background: var(--glass-bg-strong);
-      border-radius: 30px;
-      transform-origin: bottom right;
-      animation: pop .35s var(--spring);
-    }
-
-    @keyframes pop {
-      from { opacity: 0; transform: scale(.9) translateY(12px); }
+      max-height: min(500px, calc(100svh - 110px));
     }
 
     .chat-box[hidden] {
@@ -1726,348 +1272,202 @@
     }
 
     .chat-head {
-      padding: 14px 12px 12px 20px;
-      border-bottom: 1px solid var(--hairline);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      background: #fafafa;
     }
 
     .chat-head strong {
       display: block;
-      font-size: 1rem;
-      font-weight: 800;
-      letter-spacing: -.02em;
-      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #000000;
     }
 
     .chat-head small {
+      display: block;
+      font-size: 0.76rem;
       color: var(--dim);
-      font-size: .82rem;
-      font-weight: 600;
     }
 
     .chat-close {
-      width: 44px;
-      height: 44px;
-      flex: none;
-      display: grid;
-      place-items: center;
-      border: 0;
-      border-radius: 50%;
-      background: var(--glass-inset);
-      box-shadow: inset 0 0 0 1px var(--hairline);
-      color: var(--muted);
-      cursor: pointer;
-      transition: color .2s var(--ease), transform .3s var(--spring);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #27272a;
     }
 
-    .chat-close:active {
-      transform: scale(.92);
-    }
-
-    @media (hover: hover) {
-      .chat-close:hover {
-        color: var(--text);
-      }
+    .chat-close:hover {
+      background: #e4e4e7;
+      color: #000000;
     }
 
     .chat-msgs {
-      flex: 1;
+      padding: 14px;
       overflow-y: auto;
-      padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 10px;
+      flex: 1;
+      font-size: 0.85rem;
+      line-height: 1.5;
     }
 
     .msg {
-      max-width: 86%;
-      padding: 10px 15px;
-      border-radius: 20px;
-      font-size: .94rem;
-      line-height: 1.5;
+      padding: 9px 13px;
+      border-radius: 12px;
+      max-width: 88%;
       white-space: pre-line;
-      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     .msg.bot {
       align-self: flex-start;
-      border-bottom-left-radius: 7px;
-      background: var(--glass-inset);
-      box-shadow: inset 0 0 0 1px var(--hairline);
-      color: var(--text);
+      background: #f4f4f5;
+      color: #111111;
+      border-bottom-left-radius: 4px;
     }
 
     .msg.user {
       align-self: flex-end;
-      border-bottom-right-radius: 7px;
-      background: linear-gradient(180deg, var(--accent-hi), var(--accent));
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35);
-      color: var(--on-accent);
-      font-weight: 600;
+      background: #000000;
+      color: #ffffff;
+      border-bottom-right-radius: 4px;
     }
 
     .chat-sugg {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
       padding: 0 14px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
     }
 
     .chat-sugg button {
-      min-height: 44px;
-      padding: 0 14px;
-      border: 0;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 5px 10px;
       border-radius: var(--r-pill);
-      background: var(--glass-inset);
-      box-shadow: inset 0 0 0 1px var(--hairline);
-      color: var(--muted);
-      font-family: var(--font-sans);
-      font-size: .84rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: color .2s var(--ease), background-color .2s var(--ease), box-shadow .2s var(--ease);
+      border: 1px solid #d4d4d8;
+      background: #ffffff;
+      color: #18181b;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
-    @media (hover: hover) {
-      .chat-sugg button:hover {
-        color: var(--accent-text);
-        background: var(--accent-soft);
-        box-shadow: inset 0 0 0 1px var(--accent-line);
-      }
+    .chat-sugg button:hover {
+      border-color: #000000;
+      background: #f4f4f5;
     }
 
     .chat-form {
       display: flex;
       gap: 8px;
-      padding: 12px;
-      border-top: 1px solid var(--hairline);
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      background: #ffffff;
     }
 
     .chat-form input {
       flex: 1;
       min-width: 0;
-      min-height: 46px;
-      padding: 0 18px;
-      border: 0;
-      border-radius: var(--r-pill);
-      background: var(--glass-inset);
-      box-shadow: inset 0 0 0 1px var(--hairline);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: .94rem;
+      border: 1px solid #d4d4d8;
+      border-radius: 9px;
+      padding: 8px 12px;
+      font: inherit;
+      font-size: 0.85rem;
+      color: #000000;
+      background: #ffffff;
     }
 
-    .chat-form input::placeholder {
-      color: var(--dim);
-    }
-
-    .chat-form input:focus-visible {
-      outline: 0;
-      box-shadow: inset 0 0 0 2px var(--accent-text);
+    .chat-form input:focus {
+      outline: none;
+      border-color: #000000;
     }
 
     .chat-form button {
-      width: 46px;
-      height: 46px;
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: #000000;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       flex: none;
-      display: grid;
-      place-items: center;
-      border: 0;
-      border-radius: 50%;
-      background: linear-gradient(180deg, var(--accent-hi), var(--accent));
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .38);
-      color: var(--on-accent);
-      cursor: pointer;
-      transition: transform .3s var(--spring);
     }
 
-    .chat-form button:active {
-      transform: scale(.92);
+    .chat-form button:hover {
+      background: #27272a;
     }
 
-    /* ==========================================================================
-       ANIMATIONS, TRANSITION DE THÈME, PRÉFÉRENCES SYSTÈME
-       ========================================================================== */
+    /* Révélation douce au scroll (non bloquante) */
     .reveal {
-      transition: opacity .5s var(--ease), transform .6s var(--ease);
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.48s var(--ease), transform 0.48s var(--ease);
     }
 
     .reveal.is-pending {
-      opacity: .01;
-      transform: translateY(18px);
-    }
-
-    /* Bascule de thème : révélation circulaire depuis le bouton (View Transitions) */
-    ::view-transition-old(root),
-    ::view-transition-new(root) {
-      animation: none;
-      mix-blend-mode: normal;
-    }
-
-    .theme-switching,
-    .theme-switching *,
-    .theme-switching *::before,
-    .theme-switching *::after {
-      transition: none !important;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-
-      *, *::before, *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-      }
-
-      .reveal, .reveal.is-pending {
-        opacity: 1 !important;
-        transform: none !important;
-      }
-
-      .hero-visual, .hv-orb, .w-row::before {
-        transform: none;
-      }
-
-      .caret {
-        display: none;
-      }
-    }
-
-    /* Repli opaque si le flou d'arrière-plan n'est pas disponible ou pas souhaité */
-    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-      .glass { background: var(--surface-solid); }
-      .w, .thumb-label, .thumb-num { background: rgba(2, 34, 60, .62); }
-    }
-
-    @media (prefers-reduced-transparency: reduce) {
-      .glass {
-        -webkit-backdrop-filter: none;
-        backdrop-filter: none;
-        background: var(--surface-solid);
-      }
-
-      .w, .thumb-label, .thumb-num {
-        -webkit-backdrop-filter: none;
-        backdrop-filter: none;
-        background: rgba(2, 34, 60, .62);
-      }
+      opacity: 0;
+      transform: translateY(14px);
     }
 
     /* ==========================================================================
        RESPONSIVE
        ========================================================================== */
-    @media (max-width: 1100px) {
-      /* Écran plus étroit : la hauteur suit le contenu des widgets */
-      .hero-visual {
-        aspect-ratio: auto;
-      }
-    }
-
-    @media (max-width: 920px) {
-      .hero {
-        padding-top: 118px;
-      }
-
-      .hero-grid,
+    @media (max-width: 860px) {
       .about-grid,
-      .featured-grid,
-      .project-card.is-hero-project {
-        grid-template-columns: minmax(0, 1fr);
+      .project-card.is-featured,
+      .projects-grid,
+      .services-grid,
+      .skills-grid {
+        grid-template-columns: 1fr;
       }
 
-      .hero-grid {
-        min-height: 0;
-        gap: 48px;
+      .project-card.is-featured .proj-banner {
+        border-right: 0;
+        border-bottom: 1px solid #000000;
+        min-height: 120px;
       }
 
-      .hero-visual {
-        justify-self: center;
-        max-width: 420px;
-      }
-
-      .is-hero-project .project-body {
-        padding: 20px 14px 12px;
-      }
-
-      .facts-row {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-
-      .w-stat strong {
-        font-size: 2.6rem;
+      .tl-item {
+        grid-template-columns: 1fr;
+        gap: 4px;
       }
     }
 
-    /* Mobile : barre d'onglets flottante en bas (One UI), thème en haut à droite */
-    @media (max-width: 760px) {
-      .dock {
-        top: auto;
-        bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    @media (max-width: 680px) {
+      .nav-wrap {
+        top: 14px;
       }
 
       .nav {
-        max-width: 100%;
+        padding: 6px 7px;
+      }
+
+      .nav ul {
+        gap: 2px;
       }
 
       .nav a {
-        gap: 7px;
-        min-width: 44px;
-        min-height: 46px;
-        padding: 0 12px;
-        justify-content: center;
-        font-size: .84rem;
-      }
-
-      .nav a .i {
-        width: 19px;
-        height: 19px;
-      }
-
-      .nav a:not([aria-current="true"]) span {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-      }
-
-      .nav ul.ind-ready::before {
-        transition: transform .45s var(--spring), width .3s var(--ease);
-      }
-
-      .theme-toggle {
-        position: fixed;
-        top: calc(12px + env(safe-area-inset-top, 0px));
-        right: 12px;
-        width: 48px;
-        height: 48px;
+        padding: 9px 11px;
+        font-size: 0.78rem;
+        gap: 5px;
       }
 
       .hero {
-        padding: 84px 0 56px;
-      }
-
-      .section {
-        scroll-margin-top: 0;
-      }
-
-      #parcours {
-        scroll-margin-top: 24px;
-      }
-
-      .facts-row {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 14px;
+        padding-top: 108px;
+        padding-bottom: 64px;
       }
 
       .vitrine-row summary {
-        grid-template-columns: 40px minmax(0, 1fr) auto;
-        padding: 12px 16px 12px 12px;
+        grid-template-columns: 32px minmax(0, 1fr) auto;
+        padding: 15px 16px;
       }
 
       .v-sector {
@@ -2075,94 +1475,51 @@
       }
 
       .v-body {
-        padding: 4px 18px 20px;
-      }
-
-      .tl-item {
-        grid-template-columns: minmax(0, 1fr);
-        padding: 22px 20px;
+        padding: 14px 16px 18px;
       }
 
       .contact-email-box {
-        padding: 10px;
-        border-radius: 26px;
-      }
-
-      footer {
-        padding-bottom: calc(168px + env(safe-area-inset-bottom, 0px));
-      }
-
-      .chat-toggle {
-        right: 14px;
-        bottom: calc(88px + env(safe-area-inset-bottom, 0px));
-        width: 54px;
-        height: 54px;
-      }
-
-      .chat-box {
-        right: 14px;
-        bottom: calc(154px + env(safe-area-inset-bottom, 0px));
-        max-height: calc(100vh - 176px);
-        max-height: calc(100dvh - 176px);
-      }
-    }
-
-    @media (max-width: 480px) {
-      .btn {
-        padding: 0 18px;
-      }
-
-      .hero-btns .btn {
-        flex: 1 1 auto;
-      }
-
-      .hero-visual {
-        padding: 18px;
-        border-radius: 36px;
-      }
-
-      .contact-email-box {
-        display: flex;
+        padding: 12px;
         width: 100%;
       }
 
-      .copy-btn {
+      .contact-email-box .btn {
         width: 100%;
       }
-
-      .v-toggle span {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-      }
     }
 
-    @media (max-width: 400px) {
-      .nav a {
-        min-width: 42px;
-        padding: 0 11px;
-      }
-    }
-
-    @media (max-width: 359px) {
-      .w-state {
+    @media (max-width: 460px) {
+      .nav a span {
         display: none;
       }
 
       .nav a[aria-current="true"] span {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
+        display: inline;
       }
 
       .nav a {
-        min-width: 42px;
-        padding: 0 10px;
+        padding: 10px 13px;
+      }
+
+      .hero-btns .btn {
+        padding: 11px 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .caret {
+        animation: none;
+      }
+
+      .reveal,
+      .nav ul.ind-ready::before,
+      .btn,
+      .card {
+        transition: none;
       }
     }
   </style>
@@ -2171,166 +1528,200 @@
 
   <a href="#contenu" class="skip-link">Aller au contenu principal</a>
 
+  <!-- Sprite d'icônes SVG -->
   <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
-    <symbol id="i-id-card" viewBox="0 0 24 24"><path d="M13 19a4 4 0 00-8 0"/><path d="M16 10h2"/><path d="M16 14h2"/><circle cx="9" cy="12" r="3"/><rect x="2" y="5" width="20" height="14" rx="2"/></symbol>
-    <symbol id="i-folder-open" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol>
-    <symbol id="i-code-xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
-    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
-    <symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-id-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="9" cy="11.5" r="2.2"/><path d="M5.5 16.5c.8-1.6 2-2.3 3.5-2.3s2.7.7 3.5 2.3"/><path d="M15 10h3.5"/><path d="M15 14h2.5"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/></symbol>
+    <symbol id="i-pin-fill" viewBox="0 0 24 24"><path d="M12 2C7.589 2 4 5.589 4 10c0 5.25 7.12 11.44 7.423 11.7a.9.9 0 0 0 1.154 0C12.88 21.44 20 15.25 20 10c0-4.411-3.589-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></symbol>
+    <symbol id="i-briefcase-fill" viewBox="0 0 24 24"><path d="M10 3a2 2 0 0 0-2 2v1H4a2 2 0 0 0-2 2v4.5h8v-1a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1h8V8a2 2 0 0 0-2-2h-4V5a2 2 0 0 0-2-2h-4zm4 3h-4V5h4v1zm8 8h-8v.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V14H2v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5z"/></symbol>
     <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
     <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
-    <symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
-    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
-    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
     <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
-    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
-    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
   </svg>
 
   <div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
 
-  <!-- DOCK : pilule de navigation flottante + bascule de thème -->
-  <div class="dock">
-    <nav class="nav glass" aria-label="Navigation principale">
+  <!-- NAVIGATION FLOTTANTE CENTRÉE -->
+  <div class="nav-wrap">
+    <nav class="nav" aria-label="Navigation principale">
       <ul id="navMenu">
         <li><a href="#accueil" aria-current="true"><svg class="i" aria-hidden="true"><use href="#i-house"/></svg><span>Accueil</span></a></li>
-        <li><a href="#projets"><svg class="i" aria-hidden="true"><use href="#i-folder-open"/></svg><span>Projets</span></a></li>
-        <li><a href="#competences"><svg class="i" aria-hidden="true"><use href="#i-code-xml"/></svg><span>Compétences</span></a></li>
         <li><a href="#apropos"><svg class="i" aria-hidden="true"><use href="#i-id-card"/></svg><span>À propos</span></a></li>
+        <li><a href="#projets"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg><span>Projets</span></a></li>
+        <li><a href="#services"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg><span>Services</span></a></li>
         <li><a href="#contact"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Contact</span></a></li>
       </ul>
     </nav>
-
-    <button type="button" class="theme-toggle glass" id="themeToggle" aria-label="Activer le thème sombre" hidden>
-      <svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
-      <svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
-    </button>
   </div>
 
   <main id="contenu">
 
     <!-- HERO -->
     <header id="accueil" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="badge glass">
-            <span class="status-dot" aria-hidden="true"></span>
-            Disponible pour un stage
-          </p>
+      <div class="hero-inner">
+        <p class="badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Disponible pour stage &amp; freelance
+        </p>
 
-          <h1>Bonjour, je suis <span class="name">Pharel Foligan</span></h1>
+        <h1>Bonjour, je suis<br>Pharel Foligan</h1>
 
-          <p class="hero-role">
-            <span class="sr-only">Développeur web et passionné d’IA</span>
-            <span aria-hidden="true"><span id="typed">Développeur web</span><span class="caret"></span></span>
-          </p>
+        <p class="hero-role">
+          <span class="sr-only">Développeur Web, Python et IA</span>
+          <span class="typed-wrap" aria-hidden="true"><span id="typed">Développeur Web</span><span class="caret"></span></span>
+        </p>
 
-          <p class="hero-desc">
-            Étudiant en IA &amp; Big Data à l’ESGIS, je conçois des applications web, des outils Python et des systèmes Arduino. Déjà 8 projets réalisés, dont un SaaS IA en production.
-          </p>
+        <p class="hero-desc">
+          Je conçois des expériences numériques soignées, fonctionnelles et centrées sur l’utilisateur. Étudiant en L2 IA &amp; Big Data à l’ESGIS avec 8+ projets réalisés, je donne vie aux idées grâce à un code propre et un design réfléchi.
+        </p>
 
-          <ul class="hero-meta">
-            <li><svg class="i" aria-hidden="true"><use href="#i-map-pin"/></svg>Basé à Lomé, Togo</li>
-            <li><svg class="i" aria-hidden="true"><use href="#i-graduation-cap"/></svg>L2 IA &amp; Big Data · ESGIS</li>
-          </ul>
+        <ul class="hero-meta">
+          <li><svg class="i i-fill" aria-hidden="true"><use href="#i-pin-fill"/></svg>Basé à Lomé, Togo</li>
+          <li><svg class="i i-fill" aria-hidden="true"><use href="#i-briefcase-fill"/></svg>Disponible maintenant</li>
+        </ul>
 
-          <div class="hero-btns">
-            <a href="#contact" class="btn btn-primary"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg>Me contacter</a>
-            <a href="CV_Folly_Pharel_FOLIGAN.pdf" download class="btn btn-glass glass"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Télécharger mon CV</a>
-          </div>
-
-          <hr class="hero-rule">
-
-          <div class="follow">
-            <span id="followLabel">Me suivre :</span>
-            <ul aria-labelledby="followLabel">
-              <li><a class="icon-btn glass" href="https://github.com/PharelFOLIGAN" target="_blank" rel="noopener noreferrer" aria-label="GitHub (nouvel onglet)"><svg class="i i-fill" aria-hidden="true"><use href="#i-github"/></svg></a></li>
-              <li><a class="icon-btn glass" href="https://www.linkedin.com/in/folly-pharel-foligan-azedoho" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)"><svg class="i i-fill" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
-              <li><a class="icon-btn glass" href="https://wa.me/22898080246" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (nouvel onglet)"><svg class="i i-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
-              <li><a class="icon-btn glass" href="mailto:pharelffoligan@gmail.com" aria-label="Envoyer un email"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
-            </ul>
-          </div>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-dark"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg>Me contacter</a>
+          <a href="CV_Folly_Pharel_FOLIGAN.pdf" download class="btn btn-outline"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Télécharger CV</a>
         </div>
 
-        <!-- Visuel : « écran » One UI, widgets en verre sur fond accent -->
-        <div class="hero-visual" id="heroVisual" role="img" aria-label="Carte de profil : Pharel Foligan, développeur web et IA, plus de 8 projets, en L2 IA et Big Data à l’ESGIS, Liora en production.">
-          <span class="hv-orb a"></span>
-          <span class="hv-orb b"></span>
+        <hr class="hero-rule">
 
-          <div class="w w-profile">
-            <span class="w-avatar">PF</span>
-            <span class="w-id"><b>Pharel Foligan</b><span>Développeur web · IA</span></span>
-            <span class="w-state">Dispo</span>
-          </div>
-
-          <div class="w-row">
-            <div class="w w-stat">
-              <span class="w-label">Projets</span>
-              <strong>8+</strong>
-              <small>Web, IA, Python &amp; Arduino</small>
-            </div>
-            <div class="w w-stat">
-              <span class="w-label">Formation</span>
-              <strong>L2</strong>
-              <small>IA &amp; Big Data · ESGIS</small>
-            </div>
-          </div>
-
-          <div class="w w-prod">
-            <div>
-              <span class="w-label">En production</span>
-              <b>Liora</b>
-              <small>SaaS IA · Next.js + Gemini</small>
-            </div>
-            <span class="w-go"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
-          </div>
-
-          <div class="w w-dock">
-            <span>JavaScript</span>
-            <span>Next.js</span>
-            <span>Python</span>
-            <span>Arduino</span>
-          </div>
+        <div class="follow">
+          <span id="followLabel">Me suivre :</span>
+          <ul aria-labelledby="followLabel">
+            <li><a href="https://github.com/PharelFOLIGAN" target="_blank" rel="noopener noreferrer" aria-label="GitHub (nouvel onglet)"><svg class="i i-fill" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/folly-pharel-foligan-azedoho" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)"><svg class="i i-fill" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="https://wa.me/22898080246" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (nouvel onglet)"><svg class="i i-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
+            <li><a href="mailto:pharelffoligan@gmail.com" aria-label="Envoyer un email"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+          </ul>
         </div>
       </div>
     </header>
 
-    <!-- SECTION 01 : PROJETS PHARES + INDEX VITRINES -->
-    <section id="projets" class="section">
+    <!-- À PROPOS -->
+    <section id="apropos" class="section">
       <div class="container">
-        <div class="section-head">
-          <span class="tag glass"><b>01</b>Réalisations</span>
-          <h2>Découvrez mes projets <em>à la une</em>.</h2>
-          <p class="sub">Mes trois réalisations techniques principales, complétées par cinq sites vitrines déployés sur Netlify.</p>
+        <div class="section-head reveal">
+          <span class="badge"><span class="badge-dot" aria-hidden="true"></span>À propos</span>
+          <h2>Des idées aux <em>projets concrets</em>.</h2>
         </div>
 
-        <div class="featured-grid">
-          <!-- Projet 01 : Liora -->
-          <article class="glass card is-live project-card is-hero-project reveal">
-            <div class="thumb">
-              <div class="thumb-top">
-                <span class="thumb-label">SaaS · IA</span>
-                <span class="thumb-num">01</span>
-              </div>
-              <span class="thumb-code">liora-ai.vercel.app</span>
+        <div class="about-grid">
+          <div class="card about-text reveal">
+            <p>
+              Je suis <strong>Folly Pharel FOLIGAN AZEDOHO</strong>, étudiant en licence Intelligence Artificielle et Big Data à l’<strong>ESGIS</strong> (École Supérieure de Gestion, d’Informatique et des Sciences) à Lomé, Togo. J’ai validé ma première année et je suis admis en deuxième année pour la rentrée 2026.
+            </p>
+            <p>
+              Titulaire d’un <strong>baccalauréat série F2 (électronique)</strong> obtenu en 2025, j’ai une base concrète en électronique et en prototypage matériel. En parallèle, j’apprends en construisant : une application web Next.js + PostgreSQL intégrant une API d’IA, un utilitaire Python avec interface graphique, des sites vitrines sur Netlify et des systèmes automatisés sur Arduino.
+            </p>
+            <p>
+              Curieux et rigoureux, je continue à me former en autonomie à travers des réalisations concrètes et je recherche un stage ou des missions freelance pour progresser aux côtés de professionnels.
+            </p>
+          </div>
+
+          <div class="facts-col">
+            <div class="card card-hover fact reveal">
+              <strong>L1 validée</strong>
+              <span>Admis en L2 IA &amp; Big Data · ESGIS</span>
             </div>
-            <div class="project-body">
+            <div class="card card-hover fact reveal">
+              <strong>8+ projets</strong>
+              <span>Web, IA, Python &amp; Arduino</span>
+            </div>
+            <div class="card card-hover fact reveal">
+              <strong>Lomé, Togo</strong>
+              <span>Disponible stage &amp; distanciel</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="parcours" class="sub-block reveal">
+          <div class="sub-block-head">
+            <h3>Formation &amp; parcours</h3>
+            <p>Études et pratique autonome</p>
+          </div>
+
+          <div class="timeline">
+            <article class="tl-item">
+              <span class="date">Rentrée 2026</span>
+              <div>
+                <h4>Admis en Licence 2 — Intelligence Artificielle &amp; Big Data</h4>
+                <p>ESGIS, Lomé, Togo. Programme : machine learning, bases de données avancées, statistiques et architecture Big Data.</p>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <span class="date">2025 — 2026</span>
+              <div>
+                <h4>Licence 1 — Intelligence Artificielle &amp; Big Data (validée)</h4>
+                <p>ESGIS, Lomé, Togo. Algorithmique, programmation Python, mathématiques pour l’informatique et bases de données.</p>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <span class="date">2025 — 2026</span>
+              <div>
+                <h4>Projets personnels déployés</h4>
+                <p>Conception et mise en production de Liora (SaaS Next.js + Gemini AI), 5 sites vitrines sur Netlify et un outil Python open source sur GitHub.</p>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <span class="date">2025</span>
+              <div>
+                <h4>Baccalauréat série F2 (Électronique)</h4>
+                <p>Lomé, Togo. Électronique analogique et numérique, capteurs et réalisation de systèmes automatisés sur Arduino.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="badge"><span class="badge-dot" aria-hidden="true"></span>Projets</span>
+          <h2>Mes réalisations <em>à la une</em>.</h2>
+          <p class="sub">Mes trois projets techniques principaux, suivis de cinq sites vitrines déployés sur Netlify.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Projet 01 : Liora -->
+          <article class="card card-hover project-card is-featured reveal">
+            <div class="proj-banner">
+              <div class="proj-banner-top">
+                <span class="proj-cat">SaaS · IA</span>
+                <span class="proj-num">01</span>
+              </div>
+              <span class="proj-domain">liora-ai.vercel.app</span>
+            </div>
+            <div class="proj-body">
               <h3>Liora — Plateforme SaaS avec IA</h3>
               <p>Application web proposant un générateur de CV, un résumeur de PDF et un correcteur de texte grâce à l’API Gemini. Développée avec Next.js, base PostgreSQL (Drizzle ORM) et authentification JWT, mise en ligne sur Vercel.</p>
-              <ul class="chips tech" aria-label="Technologies">
+              <ul class="chips" aria-label="Technologies">
                 <li class="chip">Next.js</li>
                 <li class="chip">React 19</li>
                 <li class="chip">TypeScript</li>
@@ -2339,8 +1730,8 @@
                 <li class="chip">Gemini AI</li>
                 <li class="chip">JWT</li>
               </ul>
-              <div class="links">
-                <a href="https://liora-ai.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <div class="proj-links">
+                <a href="https://liora-ai.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
                   Voir le site<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (nouvel onglet)</span>
                 </a>
                 <span class="proj-status">Code privé · En production</span>
@@ -2349,69 +1740,67 @@
           </article>
 
           <!-- Projet 02 : Folder Compressor -->
-          <article class="glass card is-live project-card reveal">
-            <div class="thumb">
-              <div class="thumb-top">
-                <span class="thumb-label">Desktop GUI</span>
-                <span class="thumb-num">02</span>
+          <article class="card card-hover project-card reveal">
+            <div class="proj-banner">
+              <div class="proj-banner-top">
+                <span class="proj-cat">Desktop GUI</span>
+                <span class="proj-num">02</span>
               </div>
-              <span class="thumb-code">Python · Tkinter · MIT</span>
+              <span class="proj-domain">Python · Tkinter · MIT</span>
             </div>
-            <div class="project-body">
+            <div class="proj-body">
               <h3>Folder Compressor</h3>
               <p>Application de bureau avec interface graphique moderne (thème AMOLED) qui compresse en lot chaque sous-dossier en archive .zip, .cbz ou .7z. Filtrage de file, extensions personnalisées et protection contre l’écrasement.</p>
-              <ul class="chips tech" aria-label="Technologies">
+              <ul class="chips" aria-label="Technologies">
                 <li class="chip">Python</li>
                 <li class="chip">Tkinter</li>
                 <li class="chip">zipfile</li>
                 <li class="chip">Licence MIT</li>
               </ul>
-              <div class="links">
-                <a href="https://github.com/arielleEi/Folder-Compressor" target="_blank" rel="noopener noreferrer" class="btn btn-glass glass">
-                  <svg class="i i-fill" aria-hidden="true"><use href="#i-github"/></svg>Code source GitHub<span class="sr-only"> (nouvel onglet)</span>
+              <div class="proj-links">
+                <a href="https://github.com/arielleEi/Folder-Compressor" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <svg class="i i-fill" aria-hidden="true"><use href="#i-github"/></svg>Code source<span class="sr-only"> GitHub (nouvel onglet)</span>
                 </a>
               </div>
             </div>
           </article>
 
           <!-- Projet 03 : Arduino -->
-          <article class="glass card is-live project-card reveal">
-            <div class="thumb">
-              <div class="thumb-top">
-                <span class="thumb-label">Embarqué · IoT</span>
-                <span class="thumb-num">03</span>
+          <article class="card card-hover project-card reveal">
+            <div class="proj-banner">
+              <div class="proj-banner-top">
+                <span class="proj-cat">Embarqué · IoT</span>
+                <span class="proj-num">03</span>
               </div>
-              <span class="thumb-code">Arduino · C/C++ · Capteurs</span>
+              <span class="proj-domain">Arduino · C/C++ · Capteurs</span>
             </div>
-            <div class="project-body">
+            <div class="proj-body">
               <h3>Systèmes automatisés sur Arduino</h3>
               <p>Prototypes électroniques intelligents : automatisation de parking, feux tricolores adaptatifs (détection d’absence de véhicules pour fluidifier le passage au vert), éclairage automatique par présence et capteurs IR/température.</p>
-              <ul class="chips tech" aria-label="Technologies">
+              <ul class="chips" aria-label="Technologies">
                 <li class="chip">Arduino</li>
                 <li class="chip">C / C++</li>
                 <li class="chip">Capteurs IR &amp; Température</li>
                 <li class="chip">Électronique F2</li>
               </ul>
-              <div class="links">
+              <div class="proj-links">
                 <span class="proj-status">Prototypes matériels</span>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- Divulgation progressive : Vitrines déployées sur Netlify -->
-        <div class="vitrines-wrap reveal">
+        <!-- Vitrines déployées sur Netlify (04 — 08) -->
+        <div class="sub-block reveal">
           <div class="vitrines-head">
             <div>
               <h3>Sites vitrines déployés sur Netlify (04 — 08)</h3>
               <p>Propositions web responsive réalisées pour des commerces, hôtels et boutiques de Lomé.</p>
             </div>
-            <button type="button" class="btn btn-glass glass" id="toggleVitrines" aria-expanded="false">
-              Tout déplier
-            </button>
+            <button type="button" class="btn btn-soft" id="toggleVitrines" aria-expanded="false">Tout déplier</button>
           </div>
 
-          <div class="glass vitrines-list" id="vitrinesList">
+          <div class="vitrines-list" id="vitrinesList">
             <details class="vitrine-row">
               <summary>
                 <span class="v-num">04</span>
@@ -2424,7 +1813,7 @@
                   <p>Proposition commerciale de site vitrine pour une chaîne de 14 supermarchés au Togo : univers produits, promotions, magasins avec itinéraires, espace fournisseurs et contact.</p>
                   <p class="v-stack">HTML · CSS · JavaScript · Netlify</p>
                 </div>
-                <a href="https://proposition-lechampion.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="https://proposition-lechampion.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
                   Voir le site<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (nouvel onglet)</span>
                 </a>
               </div>
@@ -2442,7 +1831,7 @@
                   <p>Proposition de site vitrine pour une maison d’hôtes à Lomé : présentation des chambres et espaces, galerie photo interactive, avis clients, FAQ et simulateur de demande de séjour.</p>
                   <p class="v-stack">HTML · CSS · JavaScript · Netlify</p>
                 </div>
-                <a href="https://la-maison-da-cote.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="https://la-maison-da-cote.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
                   Voir le site<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (nouvel onglet)</span>
                 </a>
               </div>
@@ -2460,7 +1849,7 @@
                   <p>Concept de site vitrine pour un hôtel situé à Djidjolé (Lomé) : mise en valeur des chambres, piscine extérieure, restaurant, géolocalisation et formulaire de disponibilité connecté à WhatsApp.</p>
                   <p class="v-stack">HTML · CSS · JavaScript · Netlify</p>
                 </div>
-                <a href="https://mint-hotel.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="https://mint-hotel.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
                   Voir le site<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (nouvel onglet)</span>
                 </a>
               </div>
@@ -2478,7 +1867,7 @@
                   <p>Maquette de présentation pour une résidence hôtelière à Totsi (Lomé) : découverte des prestations (chambres familiales, jardin &amp; terrasse, restauration), itinéraire Google Maps et préparation de réservation.</p>
                   <p class="v-stack">HTML · CSS · JavaScript · Netlify</p>
                 </div>
-                <a href="https://residence-fafa.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="https://residence-fafa.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
                   Voir le site<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (nouvel onglet)</span>
                 </a>
               </div>
@@ -2496,7 +1885,7 @@
                   <p>Vitrine web pour une boutique de prêt-à-porter et d’accessoires (femme &amp; homme) à Lomé, conçue pour présenter les collections et faciliter la prise de contact directe via WhatsApp.</p>
                   <p class="v-stack">HTML · CSS · JavaScript · Netlify</p>
                 </div>
-                <a href="https://rhakis.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <a href="https://rhakis.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
                   Voir le site<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (nouvel onglet)</span>
                 </a>
               </div>
@@ -2506,179 +1895,131 @@
       </div>
     </section>
 
-    <!-- SECTION 02 : COMPÉTENCES HONNÊTES -->
-    <section id="competences" class="section">
+    <!-- SERVICES & COMPÉTENCES -->
+    <section id="services" class="section">
       <div class="container">
-        <div class="section-head">
-          <span class="tag glass"><b>02</b>Stack technique</span>
-          <h2>Ce que je <em>sais faire</em></h2>
-          <p class="sub">Une lecture honnête : ce que je pratique régulièrement, ce que j’ai découvert sur mes projets et ce que j’apprends en L2.</p>
+        <div class="section-head reveal">
+          <span class="badge"><span class="badge-dot" aria-hidden="true"></span>Services</span>
+          <h2>Ce que je <em>sais faire</em>.</h2>
+          <p class="sub">Des services ancrés dans mes réalisations réelles et une lecture honnête de mon niveau technique en L2.</p>
         </div>
 
-        <div class="filter-bar glass" role="group" aria-label="Filtrer les catégories de compétences">
-          <div class="filter-scroll">
+        <div class="services-grid">
+          <article class="card card-hover service-card reveal">
+            <span class="service-icon" aria-hidden="true"><svg class="i"><use href="#i-globe"/></svg></span>
+            <h3>Sites vitrines &amp; Frontend</h3>
+            <p>Création d’interfaces web responsive, rapides et propres en HTML, CSS et JavaScript, mises en ligne sur Netlify ou Vercel.</p>
+          </article>
+
+          <article class="card card-hover service-card reveal">
+            <span class="service-icon" aria-hidden="true"><svg class="i"><use href="#i-sparkles"/></svg></span>
+            <h3>Applications web &amp; IA</h3>
+            <p>Conception de prototypes Next.js / TypeScript connectés à PostgreSQL et aux API d’IA comme Gemini.</p>
+          </article>
+
+          <article class="card card-hover service-card reveal">
+            <span class="service-icon" aria-hidden="true"><svg class="i"><use href="#i-cpu"/></svg></span>
+            <h3>Python &amp; Arduino</h3>
+            <p>Développement d’utilitaires de bureau Python (Tkinter) et de systèmes électroniques automatisés à base de capteurs Arduino.</p>
+          </article>
+        </div>
+
+        <div id="competences" class="sub-block reveal">
+          <div class="sub-block-head">
+            <h3>Stack technique</h3>
+            <p>Filtrer par niveau de pratique</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrer les catégories de compétences">
             <button type="button" class="filter-btn" data-skill-filter="all" aria-pressed="true">Tout afficher</button>
             <button type="button" class="filter-btn" data-skill-filter="maitrise" aria-pressed="false">Maîtrisé</button>
             <button type="button" class="filter-btn" data-skill-filter="web" aria-pressed="false">Notions — Web</button>
             <button type="button" class="filter-btn" data-skill-filter="data" aria-pressed="false">Notions — Données &amp; IA</button>
             <button type="button" class="filter-btn" data-skill-filter="apprentissage" aria-pressed="false">En cours</button>
           </div>
-        </div>
 
-        <div class="skills-grid" id="skillsGrid">
-          <article class="glass card is-live skill-card reveal" data-skill-cat="maitrise">
-            <h3><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-check"/></svg></span>Maîtrisé</h3>
-            <ul class="chips">
-              <li class="chip">HTML / CSS</li>
-              <li class="chip">JavaScript</li>
-              <li class="chip">Arduino / Capteurs</li>
-              <li class="chip">Git / GitHub</li>
-              <li class="chip">Vercel / Netlify</li>
-            </ul>
-          </article>
-
-          <article class="glass card is-live skill-card reveal" data-skill-cat="web">
-            <h3><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-globe"/></svg></span>Notions — Web</h3>
-            <ul class="chips">
-              <li class="chip">TypeScript</li>
-              <li class="chip">React</li>
-              <li class="chip">Next.js</li>
-              <li class="chip">Node.js</li>
-              <li class="chip">Drizzle ORM</li>
-              <li class="chip">Tkinter</li>
-            </ul>
-          </article>
-
-          <article class="glass card is-live skill-card reveal" data-skill-cat="data">
-            <h3><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-database"/></svg></span>Notions — Données &amp; IA</h3>
-            <ul class="chips">
-              <li class="chip">PostgreSQL</li>
-              <li class="chip">SQL</li>
-              <li class="chip">API Gemini</li>
-              <li class="chip">JWT</li>
-              <li class="chip">Pandas / NumPy</li>
-              <li class="chip">C++</li>
-            </ul>
-          </article>
-
-          <article class="glass card is-live skill-card reveal" data-skill-cat="apprentissage">
-            <h3><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-graduation-cap"/></svg></span>En cours d’apprentissage</h3>
-            <ul class="chips">
-              <li class="chip">Python</li>
-              <li class="chip">Machine learning</li>
-              <li class="chip">Statistiques</li>
-              <li class="chip">Big Data</li>
-              <li class="chip">Anglais (B1)</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 03 : À PROPOS & PARCOURS -->
-    <section id="apropos" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="tag glass"><b>03</b>À propos</span>
-          <h2>Des idées aux <em>projets concrets</em>.</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="glass about-text reveal">
-            <p>
-              Je suis <strong>Folly Pharel FOLIGAN AZEDOHO</strong>, étudiant en licence Intelligence Artificielle et Big Data à l’<strong>ESGIS</strong> (École Supérieure de Gestion, d’Informatique et des Sciences) à Lomé, Togo. J’ai validé ma première année et je suis admis en deuxième année pour la rentrée 2026.
-            </p>
-            <p>
-              Titulaire d’un <strong>baccalauréat série F2 (électronique)</strong> obtenu en 2025, j’ai une base concrète en électronique et en prototypage matériel. En parallèle, j’apprends en construisant : une application web Next.js + PostgreSQL intégrant une API d’IA, un utilitaire Python avec interface graphique, des sites vitrines sur Netlify et des systèmes automatisés sur Arduino.
-            </p>
-            <p>
-              Curieux et rigoureux, je continue à me former en autonomie à travers des réalisations concrètes et je recherche un stage pour progresser aux côtés de professionnels.
-            </p>
-          </div>
-
-          <div class="facts-row">
-            <div class="glass card is-live fact reveal">
-              <strong>L1 validée</strong>
-              <span>Admis en L2 IA &amp; Big Data</span>
-            </div>
-            <div class="glass card is-live fact reveal">
-              <strong>8+ projets</strong>
-              <span>Web, IA, Python &amp; Arduino</span>
-            </div>
-            <div class="glass card is-live fact reveal">
-              <strong>Lomé, Togo</strong>
-              <span>Disponible pour un stage</span>
-            </div>
-          </div>
-        </div>
-
-        <div id="parcours" class="reveal">
-          <div class="section-head">
-            <span class="tag glass"><b><svg class="i" aria-hidden="true"><use href="#i-graduation-cap"/></svg></b>Parcours</span>
-            <h2>Formation et <em>expérience pratique</em>.</h2>
-          </div>
-
-          <div class="glass timeline">
-            <article class="tl-item">
-              <span class="date">RENTRÉE 2026</span>
-              <div>
-                <h3>Admis en Licence 2 — Intelligence Artificielle &amp; Big Data</h3>
-                <p>ESGIS, Lomé, Togo. Programme : machine learning, bases de données avancées, statistiques et architecture Big Data.</p>
-              </div>
+          <div class="skills-grid" id="skillsGrid">
+            <article class="card card-hover skill-card" data-skill-cat="maitrise">
+              <h4><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-check"/></svg></span>Maîtrisé</h4>
+              <ul class="chips">
+                <li class="chip">HTML / CSS</li>
+                <li class="chip">JavaScript</li>
+                <li class="chip">Arduino / Capteurs</li>
+                <li class="chip">Git / GitHub</li>
+                <li class="chip">Vercel / Netlify</li>
+              </ul>
             </article>
 
-            <article class="tl-item">
-              <span class="date">2025 — 2026</span>
-              <div>
-                <h3>Licence 1 — Intelligence Artificielle &amp; Big Data (validée)</h3>
-                <p>ESGIS, Lomé, Togo. Algorithmique, programmation Python, mathématiques pour l’informatique et bases de données.</p>
-              </div>
+            <article class="card card-hover skill-card" data-skill-cat="web">
+              <h4><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-globe"/></svg></span>Notions — Web</h4>
+              <ul class="chips">
+                <li class="chip">TypeScript</li>
+                <li class="chip">React</li>
+                <li class="chip">Next.js</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">Drizzle ORM</li>
+                <li class="chip">Tkinter</li>
+              </ul>
             </article>
 
-            <article class="tl-item">
-              <span class="date">2025 — 2026</span>
-              <div>
-                <h3>Projets personnels déployés</h3>
-                <p>Conception et mise en production de Liora (SaaS Next.js + Gemini AI), 5 sites vitrines sur Netlify et un outil Python open source sur GitHub.</p>
-              </div>
+            <article class="card card-hover skill-card" data-skill-cat="data">
+              <h4><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-database"/></svg></span>Notions — Données &amp; IA</h4>
+              <ul class="chips">
+                <li class="chip">PostgreSQL</li>
+                <li class="chip">SQL</li>
+                <li class="chip">API Gemini</li>
+                <li class="chip">JWT</li>
+                <li class="chip">Pandas / NumPy</li>
+                <li class="chip">C++</li>
+              </ul>
             </article>
 
-            <article class="tl-item">
-              <span class="date">2025</span>
-              <div>
-                <h3>Baccalauréat série F2 (Électronique)</h3>
-                <p>Lomé, Togo. Électronique analogique et numérique, capteurs et réalisation de systèmes automatisés sur Arduino.</p>
-              </div>
+            <article class="card card-hover skill-card" data-skill-cat="apprentissage">
+              <h4><span class="sq" aria-hidden="true"><svg class="i"><use href="#i-graduation"/></svg></span>En cours d’apprentissage</h4>
+              <ul class="chips">
+                <li class="chip">Python</li>
+                <li class="chip">Machine learning</li>
+                <li class="chip">Statistiques</li>
+                <li class="chip">Big Data</li>
+                <li class="chip">Anglais (B1)</li>
+              </ul>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 04 : CONTACT -->
+    <!-- CONTACT -->
     <section id="contact" class="section">
       <div class="container">
-        <div class="glass contact-box reveal">
-          <span class="tag glass"><b>04</b>Contact</span>
-          <h2>Travaillons <em>ensemble</em></h2>
-          <p>Ouvert aux opportunités de stage, aux projets collaboratifs et aux échanges autour du développement, de la data et de l’IA.</p>
+        <div class="contact-box reveal">
+          <span class="badge"><span class="badge-dot" aria-hidden="true"></span>Contact</span>
+          <h2>Travaillons <em>ensemble</em>.</h2>
+          <p>Ouvert aux opportunités de stage, aux missions freelance et aux échanges autour du développement web, de Python et de l’IA.</p>
 
           <div class="contact-email-box">
             <a href="mailto:pharelffoligan@gmail.com" id="emailLink">pharelffoligan@gmail.com</a>
-            <button type="button" class="btn btn-primary copy-btn" id="copyBtn"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span id="copyLabel">Copier l’email</span></button>
+            <button type="button" class="btn btn-dark" id="copyBtn">
+              <svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>
+              <span id="copyLabel">Copier l’email</span>
+            </button>
           </div>
           <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
 
-          <div class="socials">
-            <a href="CV_Folly_Pharel_FOLIGAN.pdf" download class="social-link"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>Télécharger le CV (PDF)</a>
-            <a href="https://github.com/PharelFOLIGAN" target="_blank" rel="noopener noreferrer" class="social-link">
+          <div class="contact-links">
+            <a href="CV_Folly_Pharel_FOLIGAN.pdf" download class="contact-pill">
+              <svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>CV (PDF)
+            </a>
+            <a href="https://github.com/PharelFOLIGAN" target="_blank" rel="noopener noreferrer" class="contact-pill">
               <svg class="i i-fill" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="sr-only"> (nouvel onglet)</span>
             </a>
-            <a href="https://www.linkedin.com/in/folly-pharel-foligan-azedoho" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a href="https://www.linkedin.com/in/folly-pharel-foligan-azedoho" target="_blank" rel="noopener noreferrer" class="contact-pill">
               <svg class="i i-fill" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="sr-only"> (nouvel onglet)</span>
             </a>
-            <a href="tel:+22898080246" class="social-link"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>+228 98 08 02 46</a>
-            <a href="https://wa.me/22898080246" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a href="tel:+22898080246" class="contact-pill">
+              <svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>+228 98 08 02 46
+            </a>
+            <a href="https://wa.me/22898080246" target="_blank" rel="noopener noreferrer" class="contact-pill">
               <svg class="i i-fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp<span class="sr-only"> (nouvel onglet)</span>
             </a>
           </div>
@@ -2691,9 +2032,7 @@
   <footer>
     <div class="container">
       <div class="footer-inner">
-        <div>
-          &copy; <span id="year">2026</span> Folly Pharel FOLIGAN AZEDOHO — Étudiant IA &amp; Big Data, ESGIS Lomé · Disponible stage (Lomé / distanciel)
-        </div>
+        <div>&copy; <span id="year">2026</span> Folly Pharel FOLIGAN AZEDOHO — Lomé, Togo</div>
         <div class="footer-links">
           <a href="#parcours">Parcours</a>
           <a href="CV_Folly_Pharel_FOLIGAN.pdf" download>CV PDF</a>
@@ -2712,17 +2051,19 @@
     id="chatToggle"
     aria-expanded="false"
     aria-controls="chatBox"
-    aria-label="Ouvrir l'assistant du portfolio">
-    <svg class="i" aria-hidden="true"><use href="#i-message-circle"/></svg>
+    aria-label="Ouvrir l’assistant du portfolio">
+    <svg class="i" aria-hidden="true"><use href="#i-message"/></svg>
   </button>
 
-  <section class="chat-box glass" id="chatBox" role="dialog" aria-label="Assistant du portfolio" hidden>
+  <section class="chat-box" id="chatBox" role="dialog" aria-label="Assistant du portfolio" hidden>
     <div class="chat-head">
       <div>
         <strong>Assistant du portfolio</strong>
-        <small>Posez-moi une question sur Pharel</small>
+        <small>Posez une question sur Pharel</small>
       </div>
-      <button type="button" class="chat-close" id="chatClose" aria-label="Fermer l'assistant"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <button type="button" class="chat-close" id="chatClose" aria-label="Fermer l’assistant">
+        <svg class="i" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
     </div>
 
     <div class="chat-msgs" id="chatMsgs" aria-live="polite"></div>
@@ -2739,70 +2080,12 @@
     (function () {
       'use strict';
 
-      const root = document.documentElement;
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
       const yearEl = document.getElementById('year');
       if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-      /* Thème clair / sombre : choix mémorisé, sinon préférence système */
-      const themeToggle = document.getElementById('themeToggle');
-      const themeColor = document.getElementById('themeColor');
-      const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
-
-      function storedTheme() {
-        try {
-          const t = localStorage.getItem('theme');
-          return t === 'light' || t === 'dark' ? t : null;
-        } catch (err) {
-          return null;
-        }
-      }
-
-      function applyTheme(theme) {
-        root.setAttribute('data-theme', theme);
-        if (themeColor) themeColor.setAttribute('content', theme === 'dark' ? '#04080d' : '#f2f5f9');
-        if (themeToggle) {
-          themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Activer le thème clair' : 'Activer le thème sombre');
-        }
-      }
-
-      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
-
-      if (themeToggle) {
-        themeToggle.hidden = false;
-        themeToggle.addEventListener('click', () => {
-          const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-          try { localStorage.setItem('theme', next); } catch (err) { /* stockage indisponible */ }
-
-          if (reduced || typeof document.startViewTransition !== 'function') {
-            applyTheme(next);
-            return;
-          }
-
-          /* Révélation circulaire qui part du bouton */
-          const r = themeToggle.getBoundingClientRect();
-          const x = r.left + r.width / 2;
-          const y = r.top + r.height / 2;
-          const radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
-
-          root.classList.add('theme-switching');
-          const vt = document.startViewTransition(() => applyTheme(next));
-          vt.ready.then(() => {
-            root.animate(
-              { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)'] },
-              { duration: 560, easing: 'cubic-bezier(.4, 0, .2, 1)', pseudoElement: '::view-transition-new(root)' }
-            );
-          }).catch(() => {});
-          vt.finished.finally(() => root.classList.remove('theme-switching'));
-        });
-      }
-
-      const onSystemTheme = e => { if (!storedTheme()) applyTheme(e.matches ? 'dark' : 'light'); };
-      if (systemDark.addEventListener) systemDark.addEventListener('change', onSystemTheme);
-
-      /* Progression de lecture, onglet actif et indicateur glissant */
+      /* Progression de lecture + indicateur glissant dans la pilule */
       const scrollBar = document.getElementById('scrollBar');
       const navMenu = document.getElementById('navMenu');
       const navLinks = Array.from(document.querySelectorAll('#navMenu a[href^="#"]'));
@@ -2816,8 +2099,9 @@
           navMenu.classList.remove('has-ind');
           return;
         }
-        navMenu.style.setProperty('--ind-x', current.offsetLeft + 'px');
-        navMenu.style.setProperty('--ind-w', current.offsetWidth + 'px');
+        const li = current.parentElement;
+        navMenu.style.setProperty('--ind-x', li.offsetLeft + 'px');
+        navMenu.style.setProperty('--ind-w', li.offsetWidth + 'px');
         navMenu.classList.add('has-ind');
       }
 
@@ -2833,7 +2117,7 @@
           if (atBottom) {
             nextId = tracked[tracked.length - 1].id;
           } else {
-            const y = window.scrollY + 160;
+            const y = window.scrollY + 180;
             for (const sec of tracked) {
               if (sec.getBoundingClientRect().top + window.scrollY <= y) nextId = sec.id;
             }
@@ -2859,10 +2143,10 @@
         if ('ResizeObserver' in window) new ResizeObserver(moveIndicator).observe(navMenu);
       }
 
-      /* Rôle « machine à écrire » sous le nom */
+      /* Effet machine à écrire sur le titre en serif */
       const typed = document.getElementById('typed');
       if (typed && !reduced) {
-        const roles = ['Développeur web', 'Passionné d’IA', 'Étudiant IA & Big Data', 'Maker Arduino'];
+        const roles = ['Développeur Web', 'Passionné d’IA', 'Étudiant IA & Big Data', 'Maker Arduino'];
         let roleIndex = 0;
         let pos = roles[0].length;
         let erasing = true;
@@ -2871,45 +2155,21 @@
           const word = roles[roleIndex];
           pos += erasing ? -1 : 1;
           typed.textContent = word.slice(0, pos);
-          let delay = erasing ? 42 : 88;
+          let delay = erasing ? 42 : 86;
           if (!erasing && pos === word.length) {
             erasing = true;
             delay = 2200;
           } else if (erasing && pos === 0) {
             erasing = false;
             roleIndex = (roleIndex + 1) % roles.length;
-            delay = 380;
+            delay = 360;
           }
           setTimeout(tick, delay);
         };
         setTimeout(tick, 2600);
       }
 
-      /* Liquid glass : reflet qui suit le pointeur + légère inclinaison du visuel */
-      if (finePointer) {
-        document.addEventListener('pointermove', e => {
-          const el = e.target instanceof Element ? e.target.closest('.glass.is-live') : null;
-          if (!el) return;
-          const r = el.getBoundingClientRect();
-          el.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px');
-          el.style.setProperty('--my', (e.clientY - r.top).toFixed(0) + 'px');
-        }, { passive: true });
-
-        const heroVisual = document.getElementById('heroVisual');
-        if (heroVisual && !reduced) {
-          heroVisual.addEventListener('pointermove', e => {
-            const r = heroVisual.getBoundingClientRect();
-            heroVisual.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5).toFixed(3));
-            heroVisual.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5).toFixed(3));
-          }, { passive: true });
-          heroVisual.addEventListener('pointerleave', () => {
-            heroVisual.style.setProperty('--px', '0');
-            heroVisual.style.setProperty('--py', '0');
-          });
-        }
-      }
-
-      /* Tout déplier / replier pour les vitrines 04-08 */
+      /* Tout déplier / replier pour les vitrines 04–08 */
       const toggleVitrines = document.getElementById('toggleVitrines');
       const vitrineRows = Array.from(document.querySelectorAll('#vitrinesList details'));
 
@@ -2943,14 +2203,7 @@
         });
       });
 
-      /* Sur mobile, le filtre choisi reste visible dans la barre défilante */
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          btn.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: reduced ? 'auto' : 'smooth' });
-        });
-      });
-
-      /* Copie d'email avec feedback visible */
+      /* Copie d'email */
       const copyBtn = document.getElementById('copyBtn');
       const copyLabel = document.getElementById('copyLabel');
       const copyFeedback = document.getElementById('copyFeedback');
@@ -2978,7 +2231,7 @@
             copyLabel.textContent = 'Copié !';
             copyFeedback.textContent = 'Adresse pharelffoligan@gmail.com copiée dans le presse-papier.';
           } catch (err) {
-            copyFeedback.textContent = 'Copie automatique bloquée : utilisez le lien email juste à côté.';
+            copyFeedback.textContent = 'Copie automatique bloquée : cliquez directement sur l’adresse email.';
           }
           copyTimer = setTimeout(() => {
             copyLabel.textContent = 'Copier l’email';
@@ -2986,7 +2239,7 @@
         });
       }
 
-      /* Révélation douce au scroll (jamais bloquante) */
+      /* Révélation douce au scroll (non bloquante) */
       const reveals = Array.from(document.querySelectorAll('.reveal'));
       if (!reduced && 'IntersectionObserver' in window && reveals.length) {
         reveals.forEach(el => {
@@ -3006,7 +2259,7 @@
         setTimeout(() => reveals.forEach(el => el.classList.remove('is-pending')), 1400);
       }
 
-      /* Assistant Chatbot (profil exact) */
+      /* Assistant Chatbot (profil exact de Pharel) */
       const PROFIL = {
         nom: "Folly Pharel FOLIGAN AZEDOHO",
         prenom: "Pharel",
@@ -3018,7 +2271,7 @@
         telephone: "+228 98 08 02 46",
         linkedin: "https://www.linkedin.com/in/folly-pharel-foligan-azedoho",
         github: "https://github.com/PharelFOLIGAN",
-        dispo: "disponible pour un stage en développement web, Python ou IA, en présentiel à Lomé ou à distance",
+        dispo: "disponible pour un stage ou des missions freelance en développement web, Python ou IA, en présentiel à Lomé ou à distance",
         langues: "français (courant) et anglais (niveau B1)",
         competences: {
           maitrise: ["HTML / CSS", "JavaScript", "Arduino / systèmes embarqués", "Git / GitHub", "Vercel / Netlify"],
@@ -3044,7 +2297,7 @@
         const t = norm(q.trim());
         if (!t) return "Posez-moi une question sur le parcours, les compétences ou les projets de " + PROFIL.prenom + ".";
         if (has(t, ["bonjour", "salut", "hello", "bonsoir", "hey", "coucou"]))
-          return "Bonjour. Je peux vous renseigner sur les projets, les compétences, la formation ou les coordonnées de " + PROFIL.prenom + ".";
+          return "Bonjour. Je peux vous renseigner sur les projets, les services, les compétences, la formation ou les coordonnées de " + PROFIL.prenom + ".";
         if (has(t, ["merci", "thanks", "parfait", "super", "top"]))
           return "Avec plaisir. N'hésitez pas si vous avez une autre question.";
         if (has(t, ["au revoir", "bye", "a plus", "a bientot", "ciao"]))
@@ -3055,6 +2308,8 @@
         }
         if (has(t, ["projet", "realisation", "portfolio", "travaux", "construit", "developpe"]))
           return PROFIL.prenom + " a réalisé 8 projets principaux (Liora SaaS IA, Folder Compressor, Arduino F2 et 5 sites vitrines sur Netlify). Demandez-moi des détails sur l'un d'eux.";
+        if (has(t, ["service", "prestation", "freelance", "mission", "site vitrine"]))
+          return PROFIL.prenom + " propose la création de sites vitrines responsive (HTML/CSS/JS), des prototypes d'applications web & IA (Next.js, Gemini) ainsi que des scripts Python et systèmes Arduino.";
         if (has(t, ["python", "typescript", "sql", "c++", "langage", "code", "web", "react", "next", "competence", "skill", "stack", "ia", "machine learning", "big data", "arduino"]))
           return "Compétences de " + PROFIL.prenom + " :\n- Maîtrisé : " + PROFIL.competences.maitrise.join(', ') + "\n- Notions (projets) : " + PROFIL.competences.notions.join(', ') + "\n- En apprentissage : " + PROFIL.competences.apprentissage.join(', ');
         if (has(t, ["stage", "alternance", "recrut", "disponib", "emploi", "job", "travail"]))
@@ -3062,7 +2317,7 @@
         if (has(t, ["ecole", "esgis", "etud", "formation", "licence", "bac", "parcours"]))
           return PROFIL.prenom + " est en " + PROFIL.niveau + " à l'" + PROFIL.ecole + ", après son " + PROFIL.bac + ".";
         if (has(t, ["experience", "entreprise", "professionnel"]))
-          return PROFIL.prenom + " n'a pas encore d'expérience en entreprise, mais il a déjà déployé Liora sur Vercel, 5 sites vitrines sur Netlify et publié un outil Python open source sur GitHub. Il recherche un premier stage.";
+          return PROFIL.prenom + " n'a pas encore d'expérience en entreprise, mais il a déjà déployé Liora sur Vercel, 5 sites vitrines sur Netlify et publié un outil Python open source sur GitHub. Il recherche un stage ou des missions.";
         if (has(t, ["contact", "email", "mail", "telephone", "tel", "numero", "linkedin", "github", "whatsapp"]))
           return "Joindre " + PROFIL.prenom + " :\n- Email : " + PROFIL.email + "\n- Tél / WhatsApp : " + PROFIL.telephone + "\n- GitHub : " + PROFIL.github + "\n- LinkedIn : " + PROFIL.linkedin;
         if (has(t, ["langue", "anglais", "francais", "parle"]))
@@ -3070,11 +2325,11 @@
         if (has(t, ["ville", "localis", "pays", "togo", "lome", "habite"]))
           return PROFIL.prenom + " est basé à " + PROFIL.ville + " et est ouvert au travail à distance.";
         if (has(t, ["cv", "curriculum", "telecharger"]))
-          return "Le CV PDF est téléchargeable depuis le bouton « Télécharger mon CV » en haut de page ou dans la section Contact.";
+          return "Le CV PDF est téléchargeable depuis le bouton « Télécharger CV » en haut de page ou dans la section Contact.";
         if (has(t, ["qui est", "presente", "a propos", "parle moi de"]))
           return PROFIL.nom + " est étudiant en " + PROFIL.niveau + " à l'" + PROFIL.ecole + ", titulaire d'un " + PROFIL.bac + ".";
 
-        return "Je peux répondre sur ses 8 projets (Liora, Folder Compressor, Arduino...), ses compétences, sa formation ESGIS ou sa disponibilité pour un stage.";
+        return "Je peux répondre sur ses 8 projets (Liora, Folder Compressor, Arduino...), ses services, ses compétences, sa formation ESGIS ou sa disponibilité.";
       }
 
       const chatToggle = document.getElementById('chatToggle');
@@ -3108,7 +2363,7 @@
         if (open) {
           if (!openedOnce) {
             openedOnce = true;
-            addMsg("Bonjour. Je suis l'assistant du portfolio de " + PROFIL.prenom + ". Posez-moi une question sur son parcours, ses compétences ou ses projets.", 'bot');
+            addMsg("Bonjour. Je suis l’assistant du portfolio de " + PROFIL.prenom + ". Posez-moi une question sur son parcours, ses services, ses compétences ou ses projets.", 'bot');
             ["Quels sont ses projets ?", "Parle-moi de Liora", "Ses compétences ?", "Comment le contacter ?"].forEach(s => {
               const b = document.createElement('button');
               b.type = 'button';
