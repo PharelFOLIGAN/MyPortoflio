@@ -1,4 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"/>
-  <text x="32" y="41" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#ffffff" letter-spacing="-1">PF</text>
+  <defs>
+    <linearGradient id="coral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c8442f"/>
+      <stop offset="55%" stop-color="#942b1d"/>
+      <stop offset="100%" stop-color="#61160b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3dc8b"/>
+      <stop offset="55%" stop-color="#d6b153"/>
+      <stop offset="100%" stop-color="#8b691e"/>
+    </linearGradient>
+    <style>
+      .bg { fill: url(#coral); stroke: #461b12; stroke-opacity: 0.25; }
+      .fg { fill: #f5f2eb; }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #1e2024; stroke: url(#gold); stroke-opacity: 0.9; }
+        .fg { fill: url(#gold); }
+      }
+    </style>
+  </defs>
+  <rect class="bg" x="2.5" y="2.5" width="59" height="59" rx="16" stroke-width="2.2"/>
+  <text class="fg" x="32" y="41" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="800" letter-spacing="-1">PF</text>
 </svg>
