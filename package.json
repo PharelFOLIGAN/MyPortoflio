@@ -1,0 +1,15 @@
+{
+  "name": "pharel-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio site with Node-based smoke tests.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
