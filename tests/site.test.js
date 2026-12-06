@@ -98,6 +98,21 @@ test('the skip link target is focusable and the education copy has one current s
   dom.window.close();
 });
 
+test('phone number, call links, and WhatsApp links use the same updated number', () => {
+  const dom = new JSDOM(html);
+  const { document } = dom.window;
+  const e164 = assistantProfile.phone.replace(/[^0-9+]/g, '');
+  const digits = e164.replace('+', '');
+  const phoneLink = document.querySelector('a[href^="tel:"]');
+  const whatsappLinks = Array.from(document.querySelectorAll('a[href^="https://wa.me/"]'));
+
+  assert.equal(phoneLink.getAttribute('href'), `tel:${e164}`);
+  assert.equal(phoneLink.textContent.replace(/\s+/g, ' ').trim().endsWith(assistantProfile.phone), true);
+  assert.equal(whatsappLinks.length, 2);
+  assert.ok(whatsappLinks.every(link => link.getAttribute('href') === `https://wa.me/${digits}`));
+  dom.window.close();
+});
+
 test('theme toggle persists, restores its choice, and updates its accessible label', t => {
   const dom = bootPage();
   t.after(() => dom.window.close());

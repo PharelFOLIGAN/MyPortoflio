@@ -15,7 +15,7 @@
     baccalaureate: 'baccalauréat série F2 (électronique), obtenu en 2025',
     city: 'Lomé, Togo',
     email: 'pharelffoligan@gmail.com',
-    phone: '+228 98 08 02 46',
+    phone: '+228 72 18 43 27',
     linkedin: 'https://www.linkedin.com/in/folly-pharel-foligan-azedoho',
     github: 'https://github.com/PharelFOLIGAN',
     availability: 'disponible pour un stage ou des missions freelance en développement web, Python ou IA, en présentiel à Lomé ou à distance',
